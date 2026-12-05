@@ -1,5 +1,6 @@
 ---
-description: Apply Google's official SEO Starter Guide principles to web development and content generation. Emphasizes descriptive URLs, canonicalization, semantic HTML, proper title/meta tags, and crawlability.
+name: seo-guided
+description: "Apply Google's official SEO Starter Guide principles to web development and content generation. Emphasizes descriptive URLs, canonicalization, semantic HTML, proper title/meta tags, and crawlability."
 ---
 
 # Google SEO Guided Skill

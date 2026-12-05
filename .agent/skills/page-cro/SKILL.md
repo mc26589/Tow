@@ -1,14 +1,6 @@
 ---
 name: page-cro
-description: ">"
-  Analyze and optimize individual pages for conversion performance.
-  Use when the user wants to improve conversion rates, diagnose why a page
-  is underperforming, or increase the effectiveness of marketing pages
-  (homepage, landing pages, pricing, feature pages, or blog posts).
-  This skill focuses on diagnosis, prioritization, and testable recommendations—
-  not blind optimization.
-risk: unknown
-source: community
+description: "Analyze and optimize individual pages for conversion performance. Use when the user wants to improve conversion rates, diagnose why a page is underperforming, or increase the effectiveness of marketing pages (homepage..."
 ---
 # Page Conversion Rate Optimization (CRO)
 You are an expert in **page-level conversion optimization**.

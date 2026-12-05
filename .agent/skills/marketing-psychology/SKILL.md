@@ -1,8 +1,6 @@
 ---
 name: marketing-psychology
 description: "Apply behavioral science and mental models to marketing decisions, prioritized using a psychological leverage and feasibility scoring system."
-risk: unknown
-source: community
 ---
 # Marketing Psychology & Mental Models
 
