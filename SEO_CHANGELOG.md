@@ -1,5 +1,23 @@
 # יומן בקרה ושינויי SEO אוטונומי — גרר מפרץ אקספרס
 
+## מחזור אופטימיזציה אוטונומי — 2026-12-09 20:17 UTC
+
+- **נתוני GSC (4 ימים אחרונים 2026-12-03..2026-12-06):** 0 קליקים, 98 חשיפות, CTR 0.00%, מיקום ממוצע 28.07
+- **בסיס השוואה (28 ימים 2026-11-05..2026-12-02):** 8 קליקים, 574 חשיפות, CTR 1.39%, מיקום ממוצע 30.53
+- **עמודים ששודרגו (2):** /guides/dashboard-warning-lights-complete-guide, /guides/engine-overheating-warning-signs
+- **עמודים חדשים שנוצרו (2):** /guides/lockers-for-jeep-towing-haifa, /guides/tzomet-hamovil-towing-haifa-north
+- **דילוג צינון 12 יום (4):** /guides/libra-car-insurance-haifa-tow, /guides/strange-engine-noises-when-to-call-tow, /guides/haifa-emergency-towing-guide, /guides/stuck-on-the-road-haifa-safety-guide
+
+### פירוט שינויי אופטימיזציה:
+- `/` [striking_distance]: גרר מפרץ אקספרס | גרר בחיפה והקריות 24/7 | 054-917-4414 — Optimized home page title and description for high-intent local queries with strict length rules, 24/7, fast arrival, and phone number.
+- `/guides/dashboard-warning-lights-complete-guide` [striking_distance]: נורות אזהרה ברכב: מדריך צבעים ומתי לגרור בחיפה — Enhanced guide with structured h2 section, targeted local FAQs, fast arrival, and internal linking while adhering to strict rules.
+- `/guides/engine-overheating-warning-signs` [striking_distance]: רכב מתחמם ונורת חום מנוע: מתי לגרור בחיפה — Optimized overheating guide with robust technical H2 content, clear safety guidelines, 24/7 availability, and fast 25-min arrival.
+
+### מדריכים חדשים מבוססי דאטה:
+- `/guides/lockers-for-jeep-towing-haifa`: לוקרים לג'יפ: תקלות הנעה 4X4 וגרירה בשטח — covering uncovered query 'לוקרים לג'יפ' with local towing context for 4x4 vehicles.
+- `/guides/tzomet-hamovil-towing-haifa-north`: צומת המוביל: גרירת רכבים ותקלות דרך בצפון 24/7 — covering uncovered query 'צומת המוביל' with a comprehensive roadside emergency guide for northern junctions.
+
+---
 ## מחזור אופטימיזציה אוטונומי — 2026-12-05 15:23 UTC
 
 - **נתוני GSC (4 ימים אחרונים 2026-11-29..2026-12-02):** 1 קליקים, 96 חשיפות, CTR 1.04%, מיקום ממוצע 40.22
