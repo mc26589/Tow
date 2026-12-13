@@ -1,5 +1,23 @@
 # יומן בקרה ושינויי SEO אוטונומי — גרר מפרץ אקספרס
 
+## מחזור אופטימיזציה אוטונומי — 2026-12-13 21:07 UTC
+
+- **נתוני GSC (4 ימים אחרונים 2026-12-07..2026-12-10):** 0 קליקים, 99 חשיפות, CTR 0.00%, מיקום ממוצע 31.83
+- **בסיס השוואה (28 ימים 2026-11-09..2026-12-06):** 8 קליקים, 619 חשיפות, CTR 1.29%, מיקום ממוצע 30.11
+- **עמודים ששודרגו (3):** /guides/engine-oil-5w30-haifa-krayot-guide, /guides/car-wont-start-morning-causes-solutions, /facts
+- **עמודים חדשים שנוצרו (2):** /guides/gesher-olga-towing-guide, /guides/kovesh-807-towing-guide
+- **דילוג צינון 12 יום (6):** /guides/libra-car-insurance-haifa-tow, /guides/tashlum-test-larchev-haifa-krayot, /guides/strange-engine-noises-when-to-call-tow, /guides/engine-overheating-warning-signs, /guides/dashboard-warning-lights-complete-guide, /guides/haifa-emergency-towing-guide
+
+### פירוט שינויי אופטימיזציה:
+- `/guides/engine-oil-5w30-haifa-krayot-guide` [striking_distance]: שמן מנוע 5W30: תקלות, נורה אדומה וגרירה בחיפה — Enhanced title and description for 5w30 search query optimization, added relevant H2 section, FAQ, and internal link based on available guides.
+- `/guides/car-wont-start-morning-causes-solutions` [striking_distance]: הרכב לא מניע בבוקר? פתרונות וגרר בחיפה 24/7 — Optimized for morning start issues with explicit 24/7, speed, phone and internal linking.
+- `/facts` [striking_distance]: עובדות שירות גרירה | גרר מפרץ אקספרס 24/7 — Optimized static page metadata to fit precise length rules and included local keywords, phone, and 24/7 speed constraints.
+
+### מדריכים חדשים מבוססי דאטה:
+- `/guides/gesher-olga-towing-guide`: גשר אולגה: חילוץ וגרירת רכבים מהכביש המהיר 24/7 — Targeting uncovered cluster 'גשר אולגה' / 'גשר דרכים 7' on Coastal Road (Kvish 2), providing robust highway emergency towing guidance with prices and steps.
+- `/guides/kovesh-807-towing-guide`: כביש 807: גרירת רכבים ושירותי דרך בגליל 24/7 — Targeting uncovered cluster 'כביש 807' in the northern/Galilee area, providing mountain road safety protocols, pricing table, and local towing instructions.
+
+---
 ## מחזור אופטימיזציה אוטונומי — 2026-12-09 20:17 UTC
 
 - **נתוני GSC (4 ימים אחרונים 2026-12-03..2026-12-06):** 0 קליקים, 98 חשיפות, CTR 0.00%, מיקום ממוצע 28.07
