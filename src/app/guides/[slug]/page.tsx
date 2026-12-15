@@ -86,6 +86,34 @@ export default async function GuideArticlePage({ params }: Props) {
                             <p className="text-xs text-slate-500">מומחה לחילוץ וגרירה</p>
                         </div>
                     </div>
+
+                    {/* Above-the-fold Emergency CTA Strip for Stuck Drivers */}
+                    <div className="mt-8 rounded-2xl gradient-trust text-white p-5 sm:p-6 shadow-md flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <div className="text-center sm:text-right">
+                            <p className="font-rubik font-bold text-lg leading-snug">
+                                תקועים עכשיו בחיפה, בקריות או בצפון?
+                            </p>
+                            <p className="text-sm text-blue-100 mt-1">
+                                הגעה תוך 25–30 דק&apos; • מחיר סופי בטלפון מ-150 ₪ • זמינות 24/7
+                            </p>
+                        </div>
+                        <div className="flex items-center gap-2.5 w-full sm:w-auto shrink-0">
+                            <a
+                                href="tel:+972549174414"
+                                className="flex-1 sm:flex-none text-center gradient-alert text-slate-950 font-rubik font-black px-5 py-3 rounded-xl text-sm sm:text-base shadow hover:opacity-95 transition-opacity whitespace-nowrap"
+                            >
+                                📞 054-917-4414
+                            </a>
+                            <a
+                                href="https://wa.me/972549174414?text=%D7%94%D7%99%D7%99%2C%20%D7%A0%D7%AA%D7%A7%D7%A2%D7%AA%D7%99%20%D7%A2%D7%9D%20%D7%94%D7%A8%D7%9B%D7%91%20%D7%95%D7%90%D7%A0%D7%99%20%D7%A6%D7%A8%D7%99%D7%9A%20%D7%92%D7%A8%D7%A8%20%D7%93%D7%97%D7%95%D7%A3"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="bg-whatsapp text-white font-bold px-4 py-3 rounded-xl text-sm sm:text-base shadow hover:bg-green-600 transition-colors whitespace-nowrap"
+                            >
+                                וואטסאפ
+                            </a>
+                        </div>
+                    </div>
                 </div>
             </header>
 
@@ -134,6 +162,15 @@ export default async function GuideArticlePage({ params }: Props) {
                         <a href="https://wa.me/972549174414" className="bg-whatsapp text-white px-8 py-4 rounded-full font-bold text-lg hover:opacity-90 transition-all">
                             שלחו הודעת וואטסאפ
                         </a>
+                    </div>
+                    <div className="mt-6 pt-6 border-t border-slate-200 flex flex-wrap justify-center gap-3 text-sm font-semibold">
+                        <Link href="/haifa" className="text-trust-blue-700 hover:underline">גרר בחיפה 24/7</Link>
+                        <span className="text-slate-300">•</span>
+                        <Link href="/krayot" className="text-trust-blue-700 hover:underline">גרר בקריות</Link>
+                        <span className="text-slate-300">•</span>
+                        <Link href="/yokneam" className="text-trust-blue-700 hover:underline">גרר ביקנעם</Link>
+                        <span className="text-slate-300">•</span>
+                        <Link href="/milon/towing-cost" className="text-trust-blue-700 hover:underline">מחירון ומחשבון גרירה 2026</Link>
                     </div>
                 </div>
             </div>

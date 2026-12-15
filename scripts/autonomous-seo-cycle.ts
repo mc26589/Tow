@@ -267,7 +267,15 @@ function containsBannedContent(text: string): boolean {
 
 function isBannedClusterTopic(cluster: GscUncoveredCluster): boolean {
     const combined = `${cluster.representativeQuery} ${cluster.relatedQueries.join(" ")}`.toLowerCase();
-    if (/פירוק|גרוטא|אופנוע|קטנוע|scrap|junk|פתח תקווה|שגריר/.test(combined)) return true;
+    // Block banned services, out-of-area locations, and non-towing car-parts/admin queries
+    if (/פירוק|גרוטא|אופנוע|קטנוע|scrap|junk|פתח תקווה|שגריר|אולגה|חדרה|כביש 807|טבריה|לוקרים|שמן מנוע|5w30|10w40|אגרת טסט|תשלום טסט|רשיון רכב|ביטוח חובה|סוללה ליאריס|סוללה לקורולה|מכון רישוי/.test(combined)) {
+        return true;
+    }
+    // Require genuine towing / roadside rescue commercial intent before creating any new guide
+    const hasTowingIntent = /גרר|גריר|חילוץ|חילוצ|נתקע|חניון|שירותי דרך|מחירון גרירה|כמה עולה גרר/.test(combined);
+    if (!hasTowingIntent) {
+        return true;
+    }
     // Block thin city x car-brand permutations
     const matchesBrand = /\b(toyota|mazda|hyundai|kia|skoda|seat|volkswagen|טויוטה|מאזדה|יונדאי|קיה|סקודה|סיאט)\b/.test(combined);
     const matchesCity = /חיפה|קריות|עכו|נשר|יקנעם|טבעון|רכסים|טירת כרמל/.test(combined);

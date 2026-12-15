@@ -235,12 +235,9 @@ export function JsonLd({ cityName, citySlug, vehicleName, vehicleSlug, faqs, isH
             "@context": "https://schema.org",
             "@type": "WebSite",
             "name": "גרר מפרץ אקספרס",
+            "alternateName": ["גרר חיפה", "גרר בחיפה והקריות"],
             "url": baseUrl,
-            "potentialAction": {
-                "@type": "SearchAction",
-                "target": `${baseUrl}/?q={search_term_string}`,
-                "query-input": "required name=search_term_string"
-            }
+            "inLanguage": "he",
         });
     }
 

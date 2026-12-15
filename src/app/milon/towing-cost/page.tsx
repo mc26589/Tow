@@ -6,14 +6,14 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 
 export const metadata: Metadata = {
     title: {
-        absolute: 'מחירון גרירה 2026: כמה עולה גרר? מחשבון חינמי מיידי',
+        absolute: 'מחירון גרירה 2026: כמה עולה גרר? מ-150 ₪ + מחשבון חינם',
     },
-    description: 'כמה עולה לגרור רכב ב-2026? בדקו תוך 10 שניות במחשבון החינמי! תעריף מקומי שקוף מ-150 ₪ ללא הפתעות. הצעת מחיר סופית בטלפון: 054-917-4414',
+    description: 'כמה עולה גרר ב-2026? גרירה עירונית 150–300 ₪, בינעירונית 8–12 ₪ לק"מ. בדקו מחיר תוך 10 שניות במחשבון החינמי או חייגו למחיר סופי: 054-917-4414',
     alternates: {
         canonical: '/milon/towing-cost',
     },
     openGraph: {
-        title: 'מחירון גרירה 2026: כמה עולה גרר? מחשבון חינמי מיידי',
+        title: 'מחירון גרירה 2026: כמה עולה גרר? מ-150 ₪ + מחשבון חינם',
         description: 'בדקו תוך 10 שניות כמה עולה לגרור רכב בחיפה, הקריות והצפון לפי מרחק, סוג רכב ושעה.',
         type: 'website',
         locale: 'he_IL',
@@ -153,6 +153,32 @@ export default function TowingCostPage() {
                                 </tr>
                             </tbody>
                         </table>
+                    </div>
+
+                    {/* Direct Conversion Strip under Pricing Table */}
+                    <div className="rounded-2xl gradient-trust text-white p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+                        <div className="text-center sm:text-right">
+                            <p className="font-rubik font-bold text-xl">רוצים מחיר סופי ומחייב תוך 30 שניות?</p>
+                            <p className="text-sm text-blue-100 mt-1">
+                                חייגו עכשיו וקבלו הצעת מחיר שקופה בטלפון ללא הפתעות — ניידת פנויה 24/7
+                            </p>
+                        </div>
+                        <div className="flex items-center gap-2.5 w-full sm:w-auto shrink-0">
+                            <a
+                                href="tel:+972549174414"
+                                className="flex-1 sm:flex-none text-center gradient-alert text-slate-950 font-rubik font-black px-6 py-3.5 rounded-xl text-base shadow hover:opacity-95 transition-opacity whitespace-nowrap"
+                            >
+                                📞 054-917-4414
+                            </a>
+                            <a
+                                href="https://wa.me/972549174414?text=%D7%94%D7%99%D7%99%2C%20%D7%90%D7%A9%D7%9E%D7%97%20%D7%9C%D7%94%D7%A6%D7%A2%D7%AA%20%D7%9E%D7%97%D7%99%D7%A8%20%D7%9C%D7%92%D7%A8%D7%99%D7%A8%D7%AA%20%D7%A8%D7%9B%D7%91"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="bg-whatsapp text-white font-bold px-5 py-3.5 rounded-xl text-base shadow hover:bg-green-600 transition-colors whitespace-nowrap"
+                            >
+                                וואטסאפ
+                            </a>
+                        </div>
                     </div>
                 </section>
 

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CITIES, VEHICLES, findCity, getWhatsAppLink, BUSINESS_INFO } from "@/lib/data";
 import { NEIGHBORHOODS } from "@/lib/data-pseo";
+import { CITY_LOCAL_PROFILES } from "@/lib/city-local-content";
 import { generateFAQs } from "@/lib/seo-content";
 import { JsonLd } from "@/components/json-ld";
 import { FAQSection } from "@/components/faq-section";
@@ -35,17 +36,18 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     if (!city) return {};
 
     const locationPhrase = getCityLocationPhrase(city.slug, city.name_he);
+    const profile = CITY_LOCAL_PROFILES[city.slug];
+    const eta = profile?.eta || (city.slug === "krayot" ? "20 דקות" : "25 דקות");
     let title: string;
     if (city.slug === "haifa") {
-        title = "גרר בחיפה 24/7 — הגעה תוך 25 דק' | החל מ-150 ₪ ⭐ 4.9";
+        title = "גרר בחיפה 24/7 — הגעה ב-25 דק' | מ-150 ₪ • 054-917-4414";
     } else if (city.slug === "krayot") {
-        title = "גרר בקריות 24/7 — הגעה תוך 20 דק' | החל מ-150 ₪ ⭐ 4.9";
+        title = "גרר בקריות 24/7 — הגעה ב-20 דק' | מ-150 ₪ • 054-917-4414";
     } else {
-        title = `גרר ${locationPhrase} 24/7 — הגעה ב-25 דק' | מ-150 ₪ ⭐ 4.9`;
+        title = `גרר ${locationPhrase} 24/7 — הגעה תוך ${eta} | מ-150 ₪`;
     }
 
-    const eta = city.slug === "krayot" ? "20 דקות" : "25 דקות";
-    const description = `נתקעתם ומחפשים גרר ${locationPhrase}? 🚛 הגעה תוך ${eta} 24/7 לכל שכונות ${city.name_he}. מחיר הוגן מ-150 ₪ בטלפון ללא הפתעות (4.9★): ${BUSINESS_INFO.displayPhone}`;
+    const description = `נתקעתם ומחפשים גרר ${locationPhrase}? 🚛 ניידת פנויה בדרך אליכם תוך ${eta} 24/7${profile ? ` (${profile.majorRoads.slice(0, 2).join(", ")})` : ""}. מחיר סופי בטלפון מ-150 ₪ ללא הפתעות: ${BUSINESS_INFO.displayPhone}`;
 
     return {
         title: {
@@ -73,7 +75,8 @@ export default async function CityPillarPage({ params }: PageProps) {
     }
 
     const locationPhrase = getCityLocationPhrase(city.slug, city.name_he);
-    const eta = city.slug === "krayot" ? "20 דקות" : "25 דקות";
+    const profile = CITY_LOCAL_PROFILES[city.slug];
+    const eta = profile?.eta || (city.slug === "krayot" ? "20 דקות" : "25 דקות");
     const faqs = generateFAQs(city.name_he, "רכבים");
     const whatsappLink = getWhatsAppLink(city.name_he);
 
@@ -147,6 +150,67 @@ export default async function CityPillarPage({ params }: PageProps) {
                     </div>
                 </div>
             </section>
+
+            {/* Unique Hyper-Local Coverage & Roads Section */}
+            {profile && (
+                <section className="py-14 bg-slate-50 border-b border-slate-200/70">
+                    <div className="max-w-5xl mx-auto px-4 space-y-8">
+                        <div className="bg-white rounded-3xl border border-slate-200 p-6 md:p-8 shadow-sm space-y-5">
+                            <h2 className="font-rubik font-bold text-2xl md:text-3xl text-slate-900">
+                                פריסת ניידות גרר {locationPhrase} — צירים ראשיים ומוסכים
+                            </h2>
+                            <p className="text-slate-700 leading-relaxed text-base md:text-lg">
+                                {profile.localHighlights}
+                            </p>
+                            <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pt-2">
+                                <div className="bg-slate-50 rounded-2xl p-5 border border-slate-100">
+                                    <h3 className="font-rubik font-bold text-slate-900 mb-3">
+                                        🛣️ צירים וכבישים מרכזיים בכיסוי מהיר:
+                                    </h3>
+                                    <div className="flex flex-wrap gap-2">
+                                        {profile.majorRoads.map((road) => (
+                                            <span
+                                                key={road}
+                                                className="bg-white border border-slate-200 text-slate-800 text-sm font-medium px-3 py-1 rounded-full"
+                                            >
+                                                {road}
+                                            </span>
+                                        ))}
+                                    </div>
+                                </div>
+                                <div className="bg-slate-50 rounded-2xl p-5 border border-slate-100">
+                                    <h3 className="font-rubik font-bold text-slate-900 mb-3">
+                                        🔧 גרירה ישירה למוסכים ואזורי תעשייה:
+                                    </h3>
+                                    <div className="flex flex-wrap gap-2">
+                                        {profile.garageHubs.map((hub) => (
+                                            <span
+                                                key={hub}
+                                                className="bg-trust-blue-50 border border-trust-blue-100 text-trust-blue-800 text-sm font-medium px-3 py-1 rounded-full"
+                                            >
+                                                {hub}
+                                            </span>
+                                        ))}
+                                    </div>
+                                </div>
+                            </div>
+                            <div className="pt-2">
+                                <h3 className="font-rubik font-bold text-slate-900 mb-3">
+                                    ✅ מצבי חירום נפוצים שאנחנו פותרים מדי יום {locationPhrase}:
+                                </h3>
+                                <ul className="space-y-2 text-slate-700 text-sm md:text-base">
+                                    {profile.commonScenarios.map((scenario) => (
+                                        <li key={scenario} className="flex items-start gap-2">
+                                            <span className="text-trust-blue-600 font-bold mt-0.5">✓</span>
+                                            <span>{scenario}</span>
+                                        </li>
+                                    ))}
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            )}
 
             {/* Local Pricing Table */}
             <section className="py-14 bg-white">

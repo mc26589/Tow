@@ -9,11 +9,11 @@ import { AgentTools } from "@/components/agent-tools";
 export const metadata: Metadata = {
     metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://grar-haifa.vercel.app'),
     title: {
-        default: "גרר בחיפה והקריות 24/7 ⭐ 4.9 | הגעה ב-25 דק' • גרר מפרץ אקספרס",
+        default: "גרר בחיפה והקריות 24/7 — הגעה ב-25 דק' | מ-150 ₪ • 054-917-4414",
         template: "%s | גרר מפרץ אקספרס",
     },
     description:
-        "נתקעתם בחיפה, בקריות או בצפון? גרר אמין מגיע תוך 25–30 דק' (דירוג 4.9★ מ-127+ לקוחות). מחיר הוגן סופי בטלפון ללא הפתעות, כולל לילה, שבת ורכב חשמלי: 054-917-4414",
+        "נתקעתם בחיפה, בקריות או בצפון? ניידת גרר פנויה יוצאת אליכם תוך 25 דק' (4.9★). מחיר סופי בטלפון החל מ-150 ₪ ללא הפתעות — גם בלילה ובשבת: 054-917-4414",
 
     openGraph: {
         type: "website",

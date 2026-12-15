@@ -53,7 +53,7 @@ export const OWNER_INFO = {
     jobTitle: "בעלים ומנהל מקצועי",
     description: "מומחה לחילוץ וגרירה עם מעל 15 שנות ניסיון בשטח. מתמחה בחילוצי תאונות מורכבים וגרירת רכבים פרטיים ומסחריים.",
     experience: "15+ שנים",
-    image: "/images/owner.jpg", // Placeholder for actual image
+    image: "/images/about-tow-truck-haifa.png",
 } as const;
 
 // Helper: find city/vehicle by slug
