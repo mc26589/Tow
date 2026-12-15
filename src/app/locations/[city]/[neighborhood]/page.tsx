@@ -17,12 +17,13 @@ export async function generateStaticParams() {
 }
 
 interface PageProps {
-    params: { city: string; neighborhood: string };
+    params: Promise<{ city: string; neighborhood: string }>;
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-    const city = findCity(params.city);
-    const neighborhood = findNeighborhood(params.neighborhood);
+    const { city: citySlug, neighborhood: neighborhoodSlug } = await params;
+    const city = findCity(citySlug);
+    const neighborhood = findNeighborhood(neighborhoodSlug);
 
     if (!city || !neighborhood) return {};
 
@@ -47,8 +48,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 }
 
 export default async function NeighborhoodPage({ params }: PageProps) {
-    const city = findCity(params.city);
-    const neighborhood = findNeighborhood(params.neighborhood);
+    const { city: citySlug, neighborhood: neighborhoodSlug } = await params;
+    const city = findCity(citySlug);
+    const neighborhood = findNeighborhood(neighborhoodSlug);
 
     if (!city || !neighborhood) {
         notFound();

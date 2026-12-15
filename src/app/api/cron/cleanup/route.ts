@@ -30,16 +30,30 @@ export async function GET(req: Request) {
             return NextResponse.json({ success: true, message: "No expired jobs found." });
         }
 
-        for (const job of expiredJobs) {
-            // Send apology message to the waiting customer
-            await sendMessage(job.customer_phone, "אנו מצטערים, לא מצאנו נהג פנוי כרגע באזורך. נשמח לעמוד לשירותך בפעם הבאה.");
+        let deletedCount = 0;
+        let failedCount = 0;
 
-            // Delete the expired job from the database
-            await supabase.from("jobs").delete().eq("id", job.id);
-            console.log(`Deleted expired job ${job.id} for phone ${job.customer_phone}`);
+        for (const job of expiredJobs) {
+            try {
+                // Send apology message to the waiting customer
+                await sendMessage(job.customer_phone, "אנו מצטערים, לא מצאנו נהג פנוי כרגע באזורך. נשמח לעמוד לשירותך בפעם הבאה.");
+
+                // Delete the expired job from the database
+                const { error: deleteError } = await supabase.from("jobs").delete().eq("id", job.id);
+                if (deleteError) {
+                    console.error(`Failed deleting expired job ${job.id}:`, deleteError);
+                    failedCount++;
+                    continue;
+                }
+                deletedCount++;
+                console.log(`Deleted expired job ${job.id} for phone ${job.customer_phone}`);
+            } catch (jobErr) {
+                console.error(`Failed processing expired job ${job.id}:`, jobErr);
+                failedCount++;
+            }
         }
 
-        return NextResponse.json({ success: true, deleted: expiredJobs.length });
+        return NextResponse.json({ success: true, deleted: deletedCount, failed: failedCount });
     } catch (e) {
         console.error("Cron route error:", e);
         return NextResponse.json({ error: "Internal Server Error" }, { status: 500 });

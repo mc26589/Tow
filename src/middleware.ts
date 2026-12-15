@@ -55,5 +55,5 @@ export function middleware(request: NextRequest) {
 
 export const config = {
     // Skip Next internals, API routes and static assets (but DO match *.md).
-    matcher: ["/((?!_next/|api/|images/|favicon\\.ico|.*\\.(?:png|jpe?g|gif|svg|webp|ico|txt|xml|html|js|css|json)$).*)"],
+    matcher: ["/((?!_next/|api/|images/|fonts/|favicon\\.ico|.*\\.(?:png|jpe?g|gif|svg|webp|ico|txt|xml|html|js|css|json|woff2|woff)$).*)"],
 };

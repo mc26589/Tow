@@ -15,12 +15,13 @@ export async function generateStaticParams() {
 }
 
 interface PageProps {
-    params: { light: string; city: string };
+    params: Promise<{ light: string; city: string }>;
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-    const city = findCity(params.city);
-    const light = findWarningLight(params.light);
+    const { city: citySlug, light: lightSlug } = await params;
+    const city = findCity(citySlug);
+    const light = findWarningLight(lightSlug);
 
     if (!city || !light || city.slug !== "haifa") return {};
 
@@ -45,8 +46,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 }
 
 export default async function WarningLightPage({ params }: PageProps) {
-    const city = findCity(params.city);
-    const light = findWarningLight(params.light);
+    const { city: citySlug, light: lightSlug } = await params;
+    const city = findCity(citySlug);
+    const light = findWarningLight(lightSlug);
 
     if (!city || !light || city.slug !== "haifa") {
         notFound();

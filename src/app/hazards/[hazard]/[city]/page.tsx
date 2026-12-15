@@ -19,14 +19,15 @@ export async function generateStaticParams() {
 }
 
 interface PageProps {
-    params: { hazard: string; city: string };
+    params: Promise<{ hazard: string; city: string }>;
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-    const city = findCity(params.city);
-    const hazard = findHazard(params.hazard);
+    const { city: citySlug, hazard: hazardSlug } = await params;
+    const city = findCity(citySlug);
+    const hazard = findHazard(hazardSlug);
 
-    const isAllowedCity = ALLOWED_HAZARD_CITIES.includes(params.city as (typeof ALLOWED_HAZARD_CITIES)[number]);
+    const isAllowedCity = ALLOWED_HAZARD_CITIES.includes(citySlug as (typeof ALLOWED_HAZARD_CITIES)[number]);
     if (!city || !hazard || !isAllowedCity) return {};
 
     const title = `${hazard.name_he} ב${city.name_he} 24/7 | הגעה ב-25 דק' ⭐`;
@@ -50,10 +51,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 }
 
 export default async function HazardPage({ params }: PageProps) {
-    const city = findCity(params.city);
-    const hazard = findHazard(params.hazard);
+    const { city: citySlug, hazard: hazardSlug } = await params;
+    const city = findCity(citySlug);
+    const hazard = findHazard(hazardSlug);
 
-    const isAllowedCity = ALLOWED_HAZARD_CITIES.includes(params.city as (typeof ALLOWED_HAZARD_CITIES)[number]);
+    const isAllowedCity = ALLOWED_HAZARD_CITIES.includes(citySlug as (typeof ALLOWED_HAZARD_CITIES)[number]);
     if (!city || !hazard || !isAllowedCity) {
         notFound();
     }

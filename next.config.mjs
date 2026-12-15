@@ -207,6 +207,19 @@ const AREA_TOPIC_REDIRECTS = [
 ];
 
 const nextConfig = {
+    async headers() {
+        return [
+            {
+                source: '/fonts/:path*',
+                headers: [
+                    {
+                        key: 'Cache-Control',
+                        value: 'public, max-age=31536000, immutable',
+                    },
+                ],
+            },
+        ];
+    },
     async redirects() {
         const guideRedirects = GUIDE_REDIRECT_GROUPS.flatMap(({ destination, slugs }) =>
             slugs.map((slug) => ({

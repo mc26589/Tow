@@ -5,9 +5,9 @@ import { JsonLd } from "@/components/json-ld";
 import Link from "next/link";
 
 interface Props {
-    params: {
+    params: Promise<{
         slug: string;
-    };
+    }>;
 }
 
 export async function generateStaticParams() {
@@ -17,7 +17,8 @@ export async function generateStaticParams() {
 }
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
-    const guide = GUIDES.find(g => g.slug === params.slug);
+    const { slug } = await params;
+    const guide = GUIDES.find(g => g.slug === slug);
     if (!guide) return {};
 
     // Avoid double-branding ("| גרר מפרץ אקספרס | גרר מפרץ אקספרס") and keep SERP title <= 65 chars
@@ -44,8 +45,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
 }
 
-export default function GuideArticlePage({ params }: Props) {
-    const guide = GUIDES.find(g => g.slug === params.slug);
+export default async function GuideArticlePage({ params }: Props) {
+    const { slug } = await params;
+    const guide = GUIDES.find(g => g.slug === slug);
     if (!guide) notFound();
 
     return (

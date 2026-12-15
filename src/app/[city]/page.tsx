@@ -22,7 +22,7 @@ export async function generateStaticParams() {
 }
 
 interface PageProps {
-    params: { city: string };
+    params: Promise<{ city: string }>;
 }
 
 function getCityLocationPhrase(citySlug: string, cityName: string) {
@@ -30,7 +30,8 @@ function getCityLocationPhrase(citySlug: string, cityName: string) {
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-    const city = findCity(params.city);
+    const { city: citySlug } = await params;
+    const city = findCity(citySlug);
     if (!city) return {};
 
     const locationPhrase = getCityLocationPhrase(city.slug, city.name_he);
@@ -64,8 +65,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     };
 }
 
-export default function CityPillarPage({ params }: PageProps) {
-    const city = findCity(params.city);
+export default async function CityPillarPage({ params }: PageProps) {
+    const { city: citySlug } = await params;
+    const city = findCity(citySlug);
     if (!city) {
         notFound();
     }

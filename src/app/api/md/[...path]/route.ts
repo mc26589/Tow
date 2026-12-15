@@ -3,8 +3,9 @@ import { markdownForPath, markdownResponse, SITE_URL } from "@/lib/agent-markdow
 // Internal rewrite target for Markdown content negotiation (see src/middleware.ts):
 //   /haifa/electric.md  (or Accept: text/markdown)  ->  /api/md/haifa/electric
 // The page path travels in the URL path (not the query string) so it survives the rewrite.
-export async function GET(_req: Request, { params }: { params: { path: string[] } }) {
-    const path = "/" + (params.path || []).map((p) => decodeURIComponent(p)).join("/");
+export async function GET(_req: Request, { params }: { params: Promise<{ path: string[] }> }) {
+    const { path: pathSegments } = await params;
+    const path = "/" + (pathSegments || []).map((p) => decodeURIComponent(p)).join("/");
     const md = markdownForPath(path);
     if (!md) {
         return markdownResponse(

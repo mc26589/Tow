@@ -25,12 +25,13 @@ export async function generateStaticParams() {
 // Dynamic Meta Tags (SEO)
 // ============================================
 interface PageProps {
-    params: { city: string; vehicle: string };
+    params: Promise<{ city: string; vehicle: string }>;
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-    const city = findCity(params.city);
-    const vehicle = findVehicle(params.vehicle);
+    const { city: citySlug, vehicle: vehicleSlug } = await params;
+    const city = findCity(citySlug);
+    const vehicle = findVehicle(vehicleSlug);
 
     if (!city || !vehicle) return {};
 
@@ -59,8 +60,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 // Page Component
 // ============================================
 export default async function CityVehiclePage({ params }: PageProps) {
-    const city = findCity(params.city);
-    const vehicle = findVehicle(params.vehicle);
+    const { city: citySlug, vehicle: vehicleSlug } = await params;
+    const city = findCity(citySlug);
+    const vehicle = findVehicle(vehicleSlug);
 
     if (!city || !vehicle) {
         notFound();

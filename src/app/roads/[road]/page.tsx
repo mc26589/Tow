@@ -12,11 +12,12 @@ export async function generateStaticParams() {
 }
 
 interface PageProps {
-    params: { road: string };
+    params: Promise<{ road: string }>;
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
-    const road = findRoad(params.road);
+    const { road: roadSlug } = await params;
+    const road = findRoad(roadSlug);
 
     if (!road) return {};
 
@@ -41,7 +42,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 }
 
 export default async function RoadPage({ params }: PageProps) {
-    const road = findRoad(params.road);
+    const { road: roadSlug } = await params;
+    const road = findRoad(roadSlug);
 
     if (!road) {
         notFound();

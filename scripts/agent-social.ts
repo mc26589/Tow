@@ -78,10 +78,9 @@ async function postToFacebook(message: string, link: string) {
 }
 
 async function runSocialSEOAgency() {
-  const model = genAI.getGenerativeModel({ 
-    model: "gemini-3.1-flash-lite-preview",
-    generationConfig: { responseMimeType: "application/json" }
-  }); 
+  const modelCandidates = Array.from(
+    new Set([process.env.GEMINI_MODEL || "gemini-2.5-flash", "gemini-3.1-flash-lite-preview"])
+  );
 
   console.log("Analyzing existing content...");
 
@@ -147,8 +146,23 @@ ${trendHint}
 `;
 
   try {
-    const result = await model.generateContent(prompt);
-    const responseText = result.response.text();
+    let responseText = "";
+    let lastErr: unknown;
+    for (const modelName of modelCandidates) {
+      try {
+        const model = genAI.getGenerativeModel({
+          model: modelName,
+          generationConfig: { responseMimeType: "application/json" }
+        });
+        const result = await model.generateContent(prompt);
+        responseText = result.response.text();
+        break;
+      } catch (err) {
+        lastErr = err;
+        console.warn(`Gemini model ${modelName} failed, trying fallback...`);
+      }
+    }
+    if (!responseText) throw lastErr || new Error("All Gemini models failed");
 
     let data;
     try {

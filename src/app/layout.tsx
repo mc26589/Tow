@@ -1,24 +1,10 @@
 import type { Metadata } from "next";
-import { Heebo, Rubik } from "next/font/google";
 import "./globals.css";
 import { Analytics } from "@vercel/analytics/react";
 import { WhatsAppCTA } from "@/components/whatsapp-cta";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { AgentTools } from "@/components/agent-tools";
-
-const heebo = Heebo({
-    subsets: ["hebrew", "latin"],
-    variable: "--font-heebo",
-    display: "swap",
-});
-
-const rubik = Rubik({
-    subsets: ["hebrew", "latin"],
-    variable: "--font-rubik",
-    display: "swap",
-    weight: ["400", "500", "600", "700", "800"],
-});
 
 export const metadata: Metadata = {
     metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://grar-haifa.vercel.app'),
@@ -64,7 +50,7 @@ export default function RootLayout({
     children: React.ReactNode;
 }) {
     return (
-        <html lang="he" dir="rtl" className={`${heebo.variable} ${rubik.variable}`}>
+        <html lang="he" dir="rtl">
             <body className="font-heebo antialiased bg-white text-slate-900">
                 <Header />
                 <main className="min-h-screen pb-safe-cta">{children}</main>
