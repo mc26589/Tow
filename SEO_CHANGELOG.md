@@ -1,5 +1,17 @@
 # יומן בקרה ושינויי SEO אוטונומי — גרר מפרץ אקספרס
 
+## מחזור אופטימיזציה אוטונומי — 2026-12-17 12:40 UTC
+
+- **נתוני GSC (4 ימים אחרונים 2026-12-11..2026-12-14):** 0 קליקים, 121 חשיפות, CTR 0.00%, מיקום ממוצע 18.96
+- **בסיס השוואה (28 ימים 2026-11-13..2026-12-10):** 5 קליקים, 653 חשיפות, CTR 0.77%, מיקום ממוצע 31.14
+- **עמודים ששודרגו (1):** /guides/car-towing-haifa-tips
+- **עמודים חדשים שנוצרו (0):** ללא (אין אשכולות חסרים מתאימים)
+- **דילוג צינון 12 יום (11):** /guides/libra-car-insurance-haifa-tow, /guides/engine-oil-5w30-haifa-krayot-guide, /guides/strange-engine-noises-when-to-call-tow, /guides/haifa-emergency-towing-guide, /guides/engine-overheating-warning-signs, /guides/hybrid-battery-failure-towing-haifa, /guides/dashboard-warning-lights-complete-guide, /guides/car-wont-start-morning-causes-solutions, /guides/gerar-shefaram-towing-guide, /guides/lockers-for-jeep-towing-haifa, /facts
+
+### פירוט שינויי אופטימיזציה:
+- `/guides/car-towing-haifa-tips` [striking_distance]: גרירת רכב בחיפה 24/7 | הגעה מהירה ומחיר הוגן — Optimized title and description for 24/7, fast arrival, and phone number, added rich HTML content targeting top queries, added relevant FAQs and internal linking.
+
+---
 ## מחזור אופטימיזציה אוטונומי — 2026-12-13 21:07 UTC
 
 - **נתוני GSC (4 ימים אחרונים 2026-12-07..2026-12-10):** 0 קליקים, 99 חשיפות, CTR 0.00%, מיקום ממוצע 31.83
