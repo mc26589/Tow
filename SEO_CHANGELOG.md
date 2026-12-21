@@ -1,5 +1,19 @@
 # יומן בקרה ושינויי SEO אוטונומי — גרר מפרץ אקספרס
 
+## מחזור אופטימיזציה אוטונומי — 2026-12-21 14:39 UTC
+
+- **נתוני GSC (4 ימים אחרונים 2026-12-15..2026-12-18):** 1 קליקים, 124 חשיפות, CTR 0.81%, מיקום ממוצע 11.79
+- **בסיס השוואה (28 ימים 2026-11-17..2026-12-14):** 3 קליקים, 696 חשיפות, CTR 0.43%, מיקום ממוצע 30.53
+- **עמודים ששודרגו (3):** /guides/automatic-transmission-repair-haifa, /guides/libra-car-insurance-haifa-tow, /guides/haifa-emergency-towing-guide
+- **עמודים חדשים שנוצרו (0):** ללא (אין אשכולות חסרים מתאימים)
+- **דילוג צינון 12 יום (1):** /guides/engine-oil-5w30-haifa-krayot-guide
+
+### פירוט שינויי אופטימיזציה:
+- `/guides/automatic-transmission-repair-haifa` [striking_distance]: גיר אוטומטי מחליק או קופץ? גרר בחיפה 24/7 — Optimized title and description for striking distance queries focusing on automatic transmission slipping and jumping, adding rich H2 content, targeted FAQs, and an internal link.
+- `/guides/libra-car-insurance-haifa-tow` [striking_distance]: ליברה גרר בחיפה והקריות: הגעה מהירה 24/7 — Enhanced CTR for Libra towing queries, provided comprehensive H2 info on insurance towing bottlenecks, and added practical FAQs and internal link.
+- `/guides/haifa-emergency-towing-guide` [striking_distance]: גרר בחיפה והקריות 24/7 | הגעה ב-25 דק | 054-917-4414 — Optimized meta tags for peak local emergency towing keywords, added structured H2 section, helpful FAQs, and internal link to boost rankings.
+
+---
 ## מחזור אופטימיזציה אוטונומי — 2026-12-17 12:40 UTC
 
 - **נתוני GSC (4 ימים אחרונים 2026-12-11..2026-12-14):** 0 קליקים, 121 חשיפות, CTR 0.00%, מיקום ממוצע 18.96
