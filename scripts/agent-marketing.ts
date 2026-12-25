@@ -127,7 +127,7 @@ async function sendWebsiteMessage(url: string, garageName: string): Promise<bool
             await page.waitForLoadState('load');
         }
 
-        const message = "שלום מצוות תכנון מוסכים (הודעה אוטומטית לבדיקה).\nאני מאיר מגרר חיפה.\nאנו מציעים שירותי גרירה אמינים, זמינים וזולים באזור חיפה והקריות. נשמח לשתף פעולה ולספק שירותי גרירה ללקוחות המוסך שלכם כשנדרש.\nלשמירת קשר והזמנות מהירות: 054-9174414 | grar-haifa.vercel.app\nנשמח לשמוע מכם!";
+        const message = "שלום מצוות תכנון מוסכים (הודעה אוטומטית לבדיקה).\nאני מאיר מגרר חיפה.\nאנו מציעים שירותי גרירה אמינים, זמינים וזולים באזור חיפה והקריות. נשמח לשתף פעולה ולספק שירותי גרירה ללקוחות המוסך שלכם כשנדרש.\nלשמירת קשר והזמנות מהירות: 054-797-2505 | grar-haifa.vercel.app\nנשמח לשמוע מכם!";
 
         // Attempt to fill forms
         const nameInputs = await page.$$("input[name*='name'], input[placeholder*='שם'], input[id*='name']");
@@ -138,7 +138,7 @@ async function sendWebsiteMessage(url: string, garageName: string): Promise<bool
 
         if (nameInputs.length > 0 && messageInputs.length > 0 && submitButtons.length > 0) {
             if (nameInputs[0]) await nameInputs[0].fill("מאיר - גרר חיפה");
-            if (phoneInputs.length > 0 && phoneInputs[0]) await phoneInputs[0].fill("054-9174414");
+            if (phoneInputs.length > 0 && phoneInputs[0]) await phoneInputs[0].fill("054-797-2505");
             if (emailInputs.length > 0 && emailInputs[0]) await emailInputs[0].fill(EMAIL_USER || "mocohen2025@gmail.com");
             if (messageInputs[0]) await messageInputs[0].fill(message);
 
@@ -181,7 +181,7 @@ async function sendEmailOffer(garage: { name: string; email: string }) {
         </ul>
         <br/>
         <p>לשמירת קשר והזמנות מהירות:</p>
-        <p>📞 <strong>054-9174414</strong></p>
+        <p>📞 <strong>054-797-2505</strong></p>
         <p>🌐 <strong><a href="https://grar-haifa.vercel.app/">grar-haifa.vercel.app</a></strong></p>
         <br/>
         <p>נשמח לשמוע מכם ולסייע כשצריך!</p>

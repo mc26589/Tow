@@ -6,7 +6,7 @@
  * 2. Check Supabase `seo_cycles_log` (+ local fallback cache) to enforce 12-day per-URL cooldown.
  * 3. Use Gemini API to:
  *    - Upgrade Striking Distance pages (pos 5-20): title, meta description, H2, FAQPage items, internal links.
- *    - Rewrite Low-CTR Top 1-5 pages (<3% CTR): 24/7, fast arrival, fair price, 054-917-4414 hooks.
+ *    - Rewrite Low-CTR Top 1-5 pages (<3% CTR): 24/7, fast arrival, fair price, 054-797-2505 hooks.
  *    - Create at most 1-2 rich Hebrew guides ONLY for uncovered GSC query clusters (no thin pSEO).
  * 4. Validate TypeScript/TSX syntax (`assertSafeToWrite`) and run Build Gate (`npm run lint` + `npm run build`).
  *    - On failure: rollback all modified files and log error to `seo_cycles_log`.
@@ -546,13 +546,13 @@ async function main() {
     if (allOptimizationInputs.length > 0) {
         const availableSourceGuides = GUIDES.map((g) => ({ slug: g.slug, title: g.title }));
         const optPrompt = `
-You are an elite Hebrew Technical SEO engineer for "גרר מפרץ אקספרס" (Towing in Haifa, Krayot, Tirat Carmel, Nesher, Akko, 24/7, fast 25-30 min arrival, fair upfront pricing, phone: 054-917-4414).
+You are an elite Hebrew Technical SEO engineer for "גרר מפרץ אקספרס" (Towing in Haifa, Krayot, Tirat Carmel, Nesher, Akko, 24/7, fast 25-30 min arrival, fair upfront pricing, phone: 054-797-2505).
 Rules:
 1. NO motorcycles towing (אופנועים) and NO scrap car buying (פירוק/גרוטאות).
 2. NEVER put unescaped double quotes inside JSON strings or Hebrew גרשיים in double-quoted contexts (use single apostrophe ' or clean wording like 25 דק').
-3. Titles <= 55 chars in Hebrew. Descriptions <= 155 chars in Hebrew and MUST include 24/7, arrival speed or fair price, and 054-917-4414.
+3. Titles <= 55 chars in Hebrew. Descriptions <= 155 chars in Hebrew and MUST include 24/7, arrival speed or fair price, and 054-797-2505.
 4. For "striking_distance" guides (kind === "guide"): also provide h2SectionHtml (rich Hebrew <h3>/<p>/<ul> answering topQueries), 1-2 new addedFaqs based on topQueries, and pick one internalLinkSourceSlug from availableSourceGuides with a short <p> internalLinkSentence linking to that route.
-5. For "low_ctr" items (pos 1-5): rewrite title & description to maximize clicks with urgency, 24/7 reliability, and 054-917-4414.
+5. For "low_ctr" items (pos 1-5): rewrite title & description to maximize clicks with urgency, 24/7 reliability, and 054-797-2505.
 
 Targets:
 ${JSON.stringify(allOptimizationInputs, null, 2)}
@@ -586,14 +586,14 @@ Return JSON:
     if (uncoveredCandidates.length > 0) {
         const existingGuideSlugs = GUIDES.map((g) => g.slug);
         const expansionPrompt = `
-You are expanding content ONLY for uncovered Hebrew search clusters with proven GSC impressions for "גרר מפרץ אקספרס" (Haifa, Krayot, Tirat Carmel, Nesher, Akko, phone 054-917-4414).
+You are expanding content ONLY for uncovered Hebrew search clusters with proven GSC impressions for "גרר מפרץ אקספרס" (Haifa, Krayot, Tirat Carmel, Nesher, Akko, phone 054-797-2505).
 Rules:
 1. Output at most ${MAX_NEW_GUIDES} comprehensive Hebrew guides covering distinct uncovered query clusters below. Do NOT duplicate existing slugs: ${existingGuideSlugs.join(", ")}.
 2. NO thin pSEO templates (no city x brand matrices), NO motorcycles, NO scrap buying.
 3. Each guide MUST have:
    - slug: ASCII kebab-case (max 60 chars)
    - title: <= 55 chars Hebrew
-   - description: <= 155 chars Hebrew including 24/7 + 054-917-4414
+   - description: <= 155 chars Hebrew including 24/7 + 054-797-2505
    - content: Rich Hebrew HTML (>= 350 words) with <h2>, <ol> action steps, a <table> with prices/times/comparison, and internal links (<a href="/haifa">, <a href="/milon/towing-cost">, etc.)
    - faqs: 3 real Q&As for FAQPage schema
    - linkingGuideSlug + linkingParagraphHtml: pick an existing guide slug to link to /guides/<new-slug>

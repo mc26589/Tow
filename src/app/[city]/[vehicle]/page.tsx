@@ -137,7 +137,7 @@ export default async function CityVehiclePage({ params }: PageProps) {
                          px-7 py-3.5 font-semibold text-base border border-white/25 hover:bg-white/25 
                          transition-colors w-full sm:w-auto justify-center"
                         >
-                            📞 054-917-4414
+                            📞 054-797-2505
                         </a>
                     </div>
                 </div>

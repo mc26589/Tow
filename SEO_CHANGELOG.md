@@ -11,7 +11,7 @@
 ### פירוט שינויי אופטימיזציה:
 - `/guides/automatic-transmission-repair-haifa` [striking_distance]: גיר אוטומטי מחליק או קופץ? גרר בחיפה 24/7 — Optimized title and description for striking distance queries focusing on automatic transmission slipping and jumping, adding rich H2 content, targeted FAQs, and an internal link.
 - `/guides/libra-car-insurance-haifa-tow` [striking_distance]: ליברה גרר בחיפה והקריות: הגעה מהירה 24/7 — Enhanced CTR for Libra towing queries, provided comprehensive H2 info on insurance towing bottlenecks, and added practical FAQs and internal link.
-- `/guides/haifa-emergency-towing-guide` [striking_distance]: גרר בחיפה והקריות 24/7 | הגעה ב-25 דק | 054-917-4414 — Optimized meta tags for peak local emergency towing keywords, added structured H2 section, helpful FAQs, and internal link to boost rankings.
+- `/guides/haifa-emergency-towing-guide` [striking_distance]: גרר בחיפה והקריות 24/7 | הגעה ב-25 דק | 054-797-2505 — Optimized meta tags for peak local emergency towing keywords, added structured H2 section, helpful FAQs, and internal link to boost rankings.
 
 ---
 ## מחזור אופטימיזציה אוטונומי — 2026-12-17 12:40 UTC
@@ -53,7 +53,7 @@
 - **דילוג צינון 12 יום (4):** /guides/libra-car-insurance-haifa-tow, /guides/strange-engine-noises-when-to-call-tow, /guides/haifa-emergency-towing-guide, /guides/stuck-on-the-road-haifa-safety-guide
 
 ### פירוט שינויי אופטימיזציה:
-- `/` [striking_distance]: גרר מפרץ אקספרס | גרר בחיפה והקריות 24/7 | 054-917-4414 — Optimized home page title and description for high-intent local queries with strict length rules, 24/7, fast arrival, and phone number.
+- `/` [striking_distance]: גרר מפרץ אקספרס | גרר בחיפה והקריות 24/7 | 054-797-2505 — Optimized home page title and description for high-intent local queries with strict length rules, 24/7, fast arrival, and phone number.
 - `/guides/dashboard-warning-lights-complete-guide` [striking_distance]: נורות אזהרה ברכב: מדריך צבעים ומתי לגרור בחיפה — Enhanced guide with structured h2 section, targeted local FAQs, fast arrival, and internal linking while adhering to strict rules.
 - `/guides/engine-overheating-warning-signs` [striking_distance]: רכב מתחמם ונורת חום מנוע: מתי לגרור בחיפה — Optimized overheating guide with robust technical H2 content, clear safety guidelines, 24/7 availability, and fast 25-min arrival.
 
@@ -74,8 +74,8 @@
 - `/guides/libra-car-insurance-haifa-tow` [striking_distance]: ליברה גרר בחיפה והקריות: מענה מהיר ב-25 דק' — Optimized title and description for high impressions on libra queries, added HTML section answering top queries, added FAQs, and internal linking.
 - `/guides/tashlum-test-larchev-haifa-krayot` [striking_distance]: אגרת טסט וגרירה למכון רישוי בחיפה והקריות — Targeted test-related queries in Haifa and Krayot, added H2 content, FAQ, and internal linking.
 - `/guides/strange-engine-noises-when-to-call-tow` [striking_distance]: רעשים מהמנוע: מתי להזמין גרר בחיפה והקריות — Optimized for engine noise queries, structured H2, added FAQ, and internal link.
-- `/guides/haifa-emergency-towing-guide` [low_ctr]: גרר בחיפה והקריות 24/7 | הגעה ב-25 דק' | 054-917-4414 — Low CTR position 1-5 optimization. Enhanced title and description with high-urgency keywords, 24/7 availability, arrival time, and phone number.
-- `/guides/stuck-on-the-road-haifa-safety-guide` [low_ctr]: תקיעה בכביש בחיפה והקריות 24/7 | גרר מהיר 054-917-4414 — Low CTR position 1-5 optimization. Rewritten title and description for maximum click-through rate, highlighting safety, 24/7 availability, fast arrival, and direct phone.
+- `/guides/haifa-emergency-towing-guide` [low_ctr]: גרר בחיפה והקריות 24/7 | הגעה ב-25 דק' | 054-797-2505 — Low CTR position 1-5 optimization. Enhanced title and description with high-urgency keywords, 24/7 availability, arrival time, and phone number.
+- `/guides/stuck-on-the-road-haifa-safety-guide` [low_ctr]: תקיעה בכביש בחיפה והקריות 24/7 | גרר מהיר 054-797-2505 — Low CTR position 1-5 optimization. Rewritten title and description for maximum click-through rate, highlighting safety, 24/7 availability, fast arrival, and direct phone.
 
 ### מדריכים חדשים מבוססי דאטה:
 - `/guides/hybrid-battery-failure-towing-haifa`: סוללה ליאריס וקורולה היברידית: תקלות וגרירה — כיסוי שאילתות GSC עבור סוללה ליאריס וקורולה היברידית, עם דגש על מניעת נזק למערכת ההנעה, זמנים, מחירון וקישוריות פנימית חזקה.

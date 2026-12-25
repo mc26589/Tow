@@ -40,9 +40,9 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     const eta = profile?.eta || (city.slug === "krayot" ? "20 דקות" : "25 דקות");
     let title: string;
     if (city.slug === "haifa") {
-        title = "גרר בחיפה 24/7 — הגעה ב-25 דק' | מ-150 ₪ • 054-917-4414";
+        title = "גרר בחיפה 24/7 — הגעה ב-25 דק' | מ-150 ₪ • 054-797-2505";
     } else if (city.slug === "krayot") {
-        title = "גרר בקריות 24/7 — הגעה ב-20 דק' | מ-150 ₪ • 054-917-4414";
+        title = "גרר בקריות 24/7 — הגעה ב-20 דק' | מ-150 ₪ • 054-797-2505";
     } else {
         title = `גרר ${locationPhrase} 24/7 — הגעה תוך ${eta} | מ-150 ₪`;
     }

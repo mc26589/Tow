@@ -138,7 +138,7 @@ export default function TowingCalculator() {
             `💰 הערכת מחיר מהמחשבון: ${estimatedPrice}\n\n` +
             `🔗 https://grar-haifa.vercel.app/`;
 
-        const whatsappUrl = `https://wa.me/972549174414?text=${encodeURIComponent(message)}`;
+        const whatsappUrl = `https://wa.me/972547972505?text=${encodeURIComponent(message)}`;
         window.open(whatsappUrl, "_blank");
     };
 

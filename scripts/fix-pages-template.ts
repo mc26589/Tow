@@ -61,7 +61,7 @@ async function run() {
                 // Extract original Hebrew H1 assuming it exists in the Metadata title
                 const titleMatch = content.match(/title:\s*"(.*?)"/);
                 const title = titleMatch ? titleMatch[1].split('|')[0].trim() : 'שירות יעיל ומהיר באזורך';
-                const formattedPhone = "054-9174414"; // Display friendly version
+                const formattedPhone = "054-797-2505"; // Display friendly version
 
                 const newSection = getHebrewContentTemplate(title, formattedPhone);
 

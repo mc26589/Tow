@@ -29,9 +29,9 @@ export const VEHICLES = [
 
 export const BUSINESS_INFO = {
     name: "גרר מפרץ אקספרס - שירותי גרירה",
-    phone: "972549174414",
-    displayPhone: "054-917-4414",
-    whatsappBase: "https://wa.me/972549174414",
+    phone: "972547972505",
+    displayPhone: "054-797-2505",
+    whatsappBase: "https://wa.me/972547972505",
     description: "שירותי גרירה מהירים ומקצועיים בצפון הארץ. הגעה מהירה, מחירים הוגנים, 24/7.",
     areas: "חיפה והקריות, טירת כרמל, נשר, עכו, יקנעם, קרית טבעון, רכסים",
     // Entity-triangulation links (GEO / Local SEO): AI answer engines and Google cross-check

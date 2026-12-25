@@ -22,7 +22,7 @@ for (const f of files) {
                 if (match.includes('תאונות') || match.includes('שירותי')) return match; // Already Hebrew
                 return '"description": "גרר מפרץ אקספרס מספקים שירותי גרירה וחילוץ 24/7 בחיפה והקריות. הגעה מהירה, מחירים הוגנים ושירות מקצועי."';
             });
-            content = content.replace(/"telephone":\s*".*?"/g, '"telephone": "tel:+972549174414"');
+            content = content.replace(/"telephone":\s*".*?"/g, '"telephone": "tel:+972547972505"');
             content = content.replace(/"priceRange":\s*".*?"/g, '"priceRange": "$"');
             content = content.replace(/"serviceType":\s*\[[\s\S]*?\]/g, '"serviceType": ["גרירת רכבים", "חילוץ דרך", "שירותי גרירה", "חילוץ 4x4"]');
 

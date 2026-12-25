@@ -114,7 +114,7 @@ function extractSpokeMeta(filePath: string): { title: string; description: strin
         currentDescription = descProp.initializer.text;
     }
 
-    const hasHighCtr = src.includes("absolute:") && (src.includes("054-917-4414") || src.includes("displayPhone"));
+    const hasHighCtr = src.includes("absolute:") && (src.includes("054-797-2505") || src.includes("displayPhone"));
     return { title: currentTitle, description: currentDescription, hasHighCtr };
 }
 
@@ -372,11 +372,11 @@ async function main() {
         topQueries: t.topQueries.map((q) => `${q.query} (${q.impressions} imp, pos ${q.position})`)
     }));
 
-    const prompt = `You are a Hebrew Google Search CTR expert for "גרר מפרץ אקספרס" (Haifa & Krayot towing service, 054-917-4414, 25 min ETA, 4.9★, starting 150 ₪, NO motorcycles, NO scrap car buying).
+    const prompt = `You are a Hebrew Google Search CTR expert for "גרר מפרץ אקספרס" (Haifa & Krayot towing service, 054-797-2505, 25 min ETA, 4.9★, starting 150 ₪, NO motorcycles, NO scrap car buying).
 Rewrite title & meta description for each page to maximize CTR (target 10%+) matching its real Google Search Console queries:
 Rules:
 - title: STRICTLY <= 55 chars Hebrew, no brand suffix, front-load the top GSC query + urgency/price/rating hook (e.g. "24/7", "תוך 25 דק'", "מ-150 ₪", "⭐ 4.9", "[2026]").
-- description: 125-155 chars Hebrew answering the query + arrival time (25 דק') + rating (4.9★) + phone CTA "054-917-4414".
+- description: 125-155 chars Hebrew answering the query + arrival time (25 דק') + rating (4.9★) + phone CTA "054-797-2505".
 - Avoid unescaped double-quotes mid-Hebrew words (never write סופ"ש in unescaped quotes; spell out או השתמש בגרש יחיד).
 
 Input pages:

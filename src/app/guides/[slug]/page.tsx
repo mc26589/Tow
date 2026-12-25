@@ -99,13 +99,13 @@ export default async function GuideArticlePage({ params }: Props) {
                         </div>
                         <div className="flex items-center gap-2.5 w-full sm:w-auto shrink-0">
                             <a
-                                href="tel:+972549174414"
+                                href="tel:+972547972505"
                                 className="flex-1 sm:flex-none text-center gradient-alert text-slate-950 font-rubik font-black px-5 py-3 rounded-xl text-sm sm:text-base shadow hover:opacity-95 transition-opacity whitespace-nowrap"
                             >
-                                📞 054-917-4414
+                                📞 054-797-2505
                             </a>
                             <a
-                                href="https://wa.me/972549174414?text=%D7%94%D7%99%D7%99%2C%20%D7%A0%D7%AA%D7%A7%D7%A2%D7%AA%D7%99%20%D7%A2%D7%9D%20%D7%94%D7%A8%D7%9B%D7%91%20%D7%95%D7%90%D7%A0%D7%99%20%D7%A6%D7%A8%D7%99%D7%9A%20%D7%92%D7%A8%D7%A8%20%D7%93%D7%97%D7%95%D7%A3"
+                                href="https://wa.me/972547972505?text=%D7%94%D7%99%D7%99%2C%20%D7%A0%D7%AA%D7%A7%D7%A2%D7%AA%D7%99%20%D7%A2%D7%9D%20%D7%94%D7%A8%D7%9B%D7%91%20%D7%95%D7%90%D7%A0%D7%99%20%D7%A6%D7%A8%D7%99%D7%9A%20%D7%92%D7%A8%D7%A8%20%D7%93%D7%97%D7%95%D7%A3"
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="bg-whatsapp text-white font-bold px-4 py-3 rounded-xl text-sm sm:text-base shadow hover:bg-green-600 transition-colors whitespace-nowrap"
@@ -156,10 +156,10 @@ export default async function GuideArticlePage({ params }: Props) {
                     <h3 className="text-2xl font-bold mb-4 text-slate-900">צריכים חילוץ או גרירה עכשיו?</h3>
                     <p className="text-slate-600 mb-8">אנחנו זמינים עבורכם 24/7 באזור חיפה, הקריות, טירת כרמל והצפון — הגעה תוך 25–30 דק&apos;.</p>
                     <div className="flex flex-col sm:flex-row justify-center gap-4">
-                        <a href="tel:+972549174414" className="bg-blue-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-700 transition-all">
-                            התקשרו עכשיו: 054-917-4414
+                        <a href="tel:+972547972505" className="bg-blue-600 text-white px-8 py-4 rounded-full font-bold text-lg hover:bg-blue-700 transition-all">
+                            התקשרו עכשיו: 054-797-2505
                         </a>
-                        <a href="https://wa.me/972549174414" className="bg-whatsapp text-white px-8 py-4 rounded-full font-bold text-lg hover:opacity-90 transition-all">
+                        <a href="https://wa.me/972547972505" className="bg-whatsapp text-white px-8 py-4 rounded-full font-bold text-lg hover:opacity-90 transition-all">
                             שלחו הודעת וואטסאפ
                         </a>
                     </div>
