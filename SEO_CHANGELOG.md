@@ -1,5 +1,19 @@
 # יומן בקרה ושינויי SEO אוטונומי — גרר מפרץ אקספרס
 
+## מחזור אופטימיזציה אוטונומי — 2026-12-25 13:21 UTC
+
+- **נתוני GSC (4 ימים אחרונים 2026-12-19..2026-12-22):** 0 קליקים, 80 חשיפות, CTR 0.00%, מיקום ממוצע 18.02
+- **בסיס השוואה (28 ימים 2026-11-21..2026-12-18):** 4 קליקים, 739 חשיפות, CTR 0.54%, מיקום ממוצע 27.49
+- **עמודים ששודרגו (3):** /areas, /guides/strange-engine-noises-when-to-call-tow, /guides/clicking-noises-automatic-transmission-haifa
+- **עמודים חדשים שנוצרו (0):** ללא (אין אשכולות חסרים מתאימים)
+- **דילוג צינון 12 יום (6):** /guides/automatic-transmission-repair-haifa, /guides/libra-car-insurance-haifa-tow, /guides/kovesh-807-towing-guide, /guides/haifa-emergency-towing-guide, /guides/car-wont-start-morning-causes-solutions, /guides/engine-oil-5w30-haifa-krayot-guide
+
+### פירוט שינויי אופטימיזציה:
+- `/areas` [striking_distance]: גרר בחיפה והצפון 24/7 | הגעה ב-25 דק | 054-797-2505 — Updated title to strictly stay under 55 chars and description to include 24/7, speed, fair price, and phone number as per strict technical SEO guidelines.
+- `/guides/strange-engine-noises-when-to-call-tow` [striking_distance]: רעשים מהמנוע: מתי להזמין גרר בחיפה | 054-797-2505 — Added structured H2 HTML answering queries, new FAQ, and an internal link while strictly maintaining character limits and contact info rules.
+- `/guides/clicking-noises-automatic-transmission-haifa` [striking_distance]: נקישות בגיר אוטומטי ומתי להזמין גרר | 054-797-2505 — Provided optimized title/description, H2 section addressing the top query, FAQ, and internal linking matching technical SEO best practices.
+
+---
 ## מחזור אופטימיזציה אוטונומי — 2026-12-21 14:39 UTC
 
 - **נתוני GSC (4 ימים אחרונים 2026-12-15..2026-12-18):** 1 קליקים, 124 חשיפות, CTR 0.81%, מיקום ממוצע 11.79
