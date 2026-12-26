@@ -7,7 +7,7 @@ export const revalidate = 3600; // Revalidate every hour
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://grar-haifa.vercel.app';
-    const staticLastMod = new Date('2026-11-14T00:00:00Z');
+    const staticLastMod = new Date('2026-12-26T00:00:00Z');
     const latestGuideDate = GUIDES.reduce((latest, g) => {
         const d = new Date(g.publishDate);
         return !isNaN(d.getTime()) && d > latest ? d : latest;
@@ -127,12 +127,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
             changeFrequency: 'weekly',
             priority: 0.85,
         },
-        ...GUIDES.map((guide) => ({
-            url: `${baseUrl}/guides/${guide.slug}`,
-            lastModified: new Date(guide.publishDate),
-            changeFrequency: 'monthly' as const,
-            priority: 0.75,
-        })),
+        ...GUIDES.map((guide) => {
+            const pubDate = new Date(guide.publishDate);
+            const lastModified = !isNaN(pubDate.getTime()) && pubDate > staticLastMod ? pubDate : staticLastMod;
+            return {
+                url: `${baseUrl}/guides/${guide.slug}`,
+                lastModified,
+                changeFrequency: 'monthly' as const,
+                priority: 0.75,
+            };
+        }),
     ];
 
     const allUrlsMap = new Map<string, MetadataRoute.Sitemap[number]>();
