@@ -1,5 +1,19 @@
 # יומן בקרה ושינויי SEO אוטונומי — גרר מפרץ אקספרס
 
+## מחזור אופטימיזציה אוטונומי — 2026-12-29 14:45 UTC
+
+- **נתוני GSC (4 ימים אחרונים 2026-12-23..2026-12-26):** 1 קליקים, 45 חשיפות, CTR 2.22%, מיקום ממוצע 23.67
+- **בסיס השוואה (28 ימים 2026-11-25..2026-12-22):** 2 קליקים, 719 חשיפות, CTR 0.28%, מיקום ממוצע 25.74
+- **עמודים ששודרגו (3):** /guides/engine-oil-5w30-haifa-krayot-guide, /guides/kovesh-807-towing-guide, /guides/car-wont-start-morning-causes-solutions
+- **עמודים חדשים שנוצרו (0):** ללא (אין אשכולות חסרים מתאימים)
+- **דילוג צינון 12 יום (3):** /guides/automatic-transmission-repair-haifa, /guides/libra-car-insurance-haifa-tow, /areas
+
+### פירוט שינויי אופטימיזציה:
+- `/guides/engine-oil-5w30-haifa-krayot-guide` [striking_distance]: שמן מנוע 5W30: נורה אדומה וגרירה 24/7 בחיפה — Optimized title and description for 28-day impressions, added comprehensive HTML section answering oil light queries, added 2 relevant FAQs, and integrated a contextual internal link.
+- `/guides/kovesh-807-towing-guide` [striking_distance]: כביש 807: גרירת רכבים ושירותי דרך 24/7 בגליל — Targeting impression query for road 807 with optimized Meta, robust H2 section, FAQ, and internal linking.
+- `/guides/car-wont-start-morning-causes-solutions` [striking_distance]: הרכב לא מניע בבוקר? גרירה 24/7 בחיפה והקריות — Refined title/description for morning non-start intent, added helpful structured HTML guidance, FAQ, and internal cross-link.
+
+---
 ## מחזור אופטימיזציה אוטונומי — 2026-12-25 13:21 UTC
 
 - **נתוני GSC (4 ימים אחרונים 2026-12-19..2026-12-22):** 0 קליקים, 80 חשיפות, CTR 0.00%, מיקום ממוצע 18.02
