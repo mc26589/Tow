@@ -9,8 +9,8 @@ import { AgentTools } from "@/components/agent-tools";
 export const metadata: Metadata = {
     metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://grar-haifa.vercel.app'),
     title: {
-        default: "גרר בחיפה והקריות 24/7 — הגעה ב-25 דק' | מ-150 ₪ • 054-797-2505",
-        template: "%s | גרר מפרץ אקספרס",
+        default: "גרר מאיר | גרר בחיפה והקריות 24/7 — הגעה ב-25 דק' • 054-797-2505",
+        template: "%s | גרר מאיר",
     },
     description:
         "נתקעתם בחיפה, בקריות או בצפון? ניידת גרר פנויה יוצאת אליכם תוך 25 דק' (4.9★). מחיר סופי בטלפון החל מ-150 ₪ ללא הפתעות — גם בלילה ובשבת: 054-797-2505",
@@ -18,13 +18,13 @@ export const metadata: Metadata = {
     openGraph: {
         type: "website",
         locale: "he_IL",
-        siteName: "גרר מפרץ אקספרס",
+        siteName: "גרר מאיר",
         images: [
             {
                 url: "/images/about-tow-truck-haifa.png",
                 width: 1200,
                 height: 630,
-                alt: "גרר מפרץ אקספרס - שירותי גרירה וחילוץ בחיפה והקריות",
+                alt: "גרר מאיר - שירותי גרירה וחילוץ בחיפה והקריות",
             },
         ],
     },

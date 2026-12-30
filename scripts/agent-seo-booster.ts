@@ -372,7 +372,7 @@ async function main() {
         topQueries: t.topQueries.map((q) => `${q.query} (${q.impressions} imp, pos ${q.position})`)
     }));
 
-    const prompt = `You are a Hebrew Google Search CTR expert for "גרר מפרץ אקספרס" (Haifa & Krayot towing service, 054-797-2505, 25 min ETA, 4.9★, starting 150 ₪, NO motorcycles, NO scrap car buying).
+    const prompt = `You are a Hebrew Google Search CTR expert for "גרר מאיר" (Haifa & Krayot towing service, 054-797-2505, 25 min ETA, 4.9★, starting 150 ₪, NO motorcycles, NO scrap car buying).
 Rewrite title & meta description for each page to maximize CTR (target 10%+) matching its real Google Search Console queries:
 Rules:
 - title: STRICTLY <= 55 chars Hebrew, no brand suffix, front-load the top GSC query + urgency/price/rating hook (e.g. "24/7", "תוך 25 דק'", "מ-150 ₪", "⭐ 4.9", "[2026]").

@@ -15,6 +15,7 @@ export async function GET() {
 > 24/7 towing, roadside recovery and vehicle-extraction service in Haifa, the Krayot (Haifa Bay suburbs) and Northern Israel. Dispatch phone: ${BUSINESS_INFO.displayPhone} (+${BUSINESS_INFO.phone}). Typical arrival in the core area: ~25–35 minutes. Final price is quoted by phone before dispatch.
 
 - Owner / operator: ${OWNER_INFO.name} — ${OWNER_INFO.description}
+- Google Business Profile: [${BUSINESS_INFO.googleBusinessName}](${BUSINESS_INFO.googleBusinessUrl}) (${BUSINESS_INFO.googleRating}★ from ${BUSINESS_INFO.googleReviewCount} Google reviews)
 - Service areas: ${BUSINESS_INFO.areas}
 - Specialties: flatbed recovery for electric vehicles (EVs must not be towed on their wheels), low-clearance extraction from underground parking garages, 4x4 off-road / mud recovery, accident recovery on major routes such as Route 22, Route 75 and the Carmel Tunnels.
 - Language of the site: Hebrew (he-IL). Markdown versions are available for every key page: append \`.md\` to the URL, or send the header \`Accept: text/markdown\`.

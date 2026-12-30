@@ -546,7 +546,7 @@ async function main() {
     if (allOptimizationInputs.length > 0) {
         const availableSourceGuides = GUIDES.map((g) => ({ slug: g.slug, title: g.title }));
         const optPrompt = `
-You are an elite Hebrew Technical SEO engineer for "גרר מפרץ אקספרס" (Towing in Haifa, Krayot, Tirat Carmel, Nesher, Akko, 24/7, fast 25-30 min arrival, fair upfront pricing, phone: 054-797-2505).
+You are an elite Hebrew Technical SEO engineer for "גרר מאיר" (Towing in Haifa, Krayot, Tirat Carmel, Nesher, Akko, 24/7, fast 25-30 min arrival, fair upfront pricing, phone: 054-797-2505).
 Rules:
 1. NO motorcycles towing (אופנועים) and NO scrap car buying (פירוק/גרוטאות).
 2. NEVER put unescaped double quotes inside JSON strings or Hebrew גרשיים in double-quoted contexts (use single apostrophe ' or clean wording like 25 דק').
@@ -586,7 +586,7 @@ Return JSON:
     if (uncoveredCandidates.length > 0) {
         const existingGuideSlugs = GUIDES.map((g) => g.slug);
         const expansionPrompt = `
-You are expanding content ONLY for uncovered Hebrew search clusters with proven GSC impressions for "גרר מפרץ אקספרס" (Haifa, Krayot, Tirat Carmel, Nesher, Akko, phone 054-797-2505).
+You are expanding content ONLY for uncovered Hebrew search clusters with proven GSC impressions for "גרר מאיר" (Haifa, Krayot, Tirat Carmel, Nesher, Akko, phone 054-797-2505).
 Rules:
 1. Output at most ${MAX_NEW_GUIDES} comprehensive Hebrew guides covering distinct uncovered query clusters below. Do NOT duplicate existing slugs: ${existingGuideSlugs.join(", ")}.
 2. NO thin pSEO templates (no city x brand matrices), NO motorcycles, NO scrap buying.
@@ -766,7 +766,7 @@ Return JSON:
             createdGuides,
         });
         const existingChangelog = fs.existsSync(CHANGELOG_FILE) ? fs.readFileSync(CHANGELOG_FILE, "utf-8") : "";
-        const header = "# יומן בקרה ושינויי SEO אוטונומי — גרר מפרץ אקספרס\n\n";
+        const header = "# יומן בקרה ושינויי SEO אוטונומי — גרר מאיר\n\n";
         const bodyWithoutHeader = existingChangelog.startsWith(header)
             ? existingChangelog.slice(header.length)
             : existingChangelog;

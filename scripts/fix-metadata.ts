@@ -11,16 +11,16 @@ for (const f of files) {
             let content = fs.readFileSync(filePath, 'utf-8');
 
             // 1. Translate metadata and OpenGraph descriptions
-            content = content.replace(/description:\s*[`'"].*?[`'"]/g, "description: 'גרר מפרץ אקספרס מספקים שירותי גרירה וחילוץ 24/7 בחיפה והקריות. הגעה מהירה, מחירים הוגנים ושירות מקצועי. התקשרו עכשיו!'");
+            content = content.replace(/description:\s*[`'"].*?[`'"]/g, "description: 'גרר מאיר מספקים שירותי גרירה וחילוץ 24/7 בחיפה והקריות. הגעה מהירה, מחירים הוגנים ושירות מקצועי. התקשרו עכשיו!'");
 
             // 2. Translate keywords
-            content = content.replace(/keywords:\s*[`'"].*?[`'"]/g, "keywords: 'גרר, גרירה, חילוץ, חיפה, קריות, חילוץ 4x4, שירותי גרירה, גרר מפרץ אקספרס'");
+            content = content.replace(/keywords:\s*[`'"].*?[`'"]/g, "keywords: 'גרר, גרירה, חילוץ, חיפה, קריות, חילוץ 4x4, שירותי גרירה, גרר מאיר'");
 
             // 3. Translate JSON-LD fields
-            content = content.replace(/"name":\s*"Towing Rescue Haifa"/g, '"name": "גרר מפרץ אקספרס"');
+            content = content.replace(/"name":\s*"Towing Rescue Haifa"/g, '"name": "גרר מאיר"');
             content = content.replace(/"description":\s*".*?"/g, (match) => {
                 if (match.includes('תאונות') || match.includes('שירותי')) return match; // Already Hebrew
-                return '"description": "גרר מפרץ אקספרס מספקים שירותי גרירה וחילוץ 24/7 בחיפה והקריות. הגעה מהירה, מחירים הוגנים ושירות מקצועי."';
+                return '"description": "גרר מאיר מספקים שירותי גרירה וחילוץ 24/7 בחיפה והקריות. הגעה מהירה, מחירים הוגנים ושירות מקצועי."';
             });
             content = content.replace(/"telephone":\s*".*?"/g, '"telephone": "tel:+972547972505"');
             content = content.replace(/"priceRange":\s*".*?"/g, '"priceRange": "$"');

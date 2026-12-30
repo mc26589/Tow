@@ -85,7 +85,7 @@ export default async function HazardPage({ params }: PageProps) {
                     </h1>
 
                     <p className="text-lg text-slate-600 max-w-2xl mx-auto mb-10 leading-relaxed font-semibold">
-                        {hazard.description} הצוות של גרר מפרץ אקספרס מגיע עם הכלים הנכונים לחלץ אתכם בבטחה וללא נזקים נוספים.
+                        {hazard.description} הצוות של גרר מאיר מגיע עם הכלים הנכונים לחלץ אתכם בבטחה וללא נזקים נוספים.
                     </p>
 
                     <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-10 max-w-xl mx-auto">

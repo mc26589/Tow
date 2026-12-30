@@ -30,7 +30,7 @@ export default function HomePage() {
                     __html: JSON.stringify({
                         "@context": "https://schema.org",
                         "@type": "WebApplication",
-                        "name": "מחשבון מחיר גרירה - גרר מפרץ אקספרס",
+                        "name": "מחשבון מחיר גרירה - גרר מאיר",
                         "description": "מחשבון אונליין חינמי להערכת מחיר גרירת רכב בישראל. מבוסס על בינה מלאכותית (AI) עם חישוב מרחק, סוג רכב, ומורכבות הגרירה.",
                         "url": "https://grar-haifa.vercel.app/#calculator",
                         "applicationCategory": "UtilityApplication",
@@ -126,10 +126,15 @@ export default function HomePage() {
                     </div>
 
                     {/* Trust indicators */}
-                    <div className="flex items-center justify-center gap-6 mt-10 text-sm text-blue-200">
-                        <div className="flex items-center gap-1.5">
-                            <span>⭐</span> 4.9/5 דירוג
-                        </div>
+                    <div className="flex flex-wrap items-center justify-center gap-6 mt-10 text-sm text-blue-200">
+                        <a
+                            href={BUSINESS_INFO.googleBusinessUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="flex items-center gap-1.5 hover:text-white underline decoration-blue-300/60 underline-offset-4 transition-colors"
+                        >
+                            <span>⭐</span> {BUSINESS_INFO.googleRating}/5 בגוגל ({BUSINESS_INFO.googleReviewCount} ביקורות — גרר מאיר)
+                        </a>
                         <div className="flex items-center gap-1.5">
                             <span>🚛</span> 500+ גרירות
                         </div>

@@ -74,6 +74,7 @@ function contactBlock(): string {
         `## How to contact (dispatch)`,
         `- **Phone (24/7):** ${BUSINESS_INFO.displayPhone} (international: +${BUSINESS_INFO.phone})`,
         `- **WhatsApp:** ${BUSINESS_INFO.whatsappBase}`,
+        `- **Google Business Profile:** ${BUSINESS_INFO.googleBusinessUrl} (${BUSINESS_INFO.googleBusinessName}, ${BUSINESS_INFO.googleRating}★ / ${BUSINESS_INFO.googleReviewCount} reviews)`,
         `- **Pricing:** a final price quote is given by phone before a truck is dispatched.`,
         ``,
     ].join("\n");
@@ -134,6 +135,7 @@ export function buildEntityMarkdown(q: EntityQuery): string {
     md += `| Subject | Predicate | Object |\n|---|---|---|\n`;
     md += `| ${BUSINESS_INFO.name} | is_a | 24/7 Towing Service (גרר) |\n`;
     md += `| ${BUSINESS_INFO.name} | telephone | +${BUSINESS_INFO.phone} |\n`;
+    md += `| ${BUSINESS_INFO.name} | google_business_profile | ${BUSINESS_INFO.googleBusinessUrl} |\n`;
     md += `| ${BUSINESS_INFO.name} | service_area | ${BUSINESS_INFO.areas} |\n`;
     md += `| ${BUSINESS_INFO.name} | founder | ${OWNER_INFO.name} (${OWNER_INFO.experience} experience) |\n`;
     if (city) md += `| ${BUSINESS_INFO.name} | operates_in | ${city.name_he} |\n`;

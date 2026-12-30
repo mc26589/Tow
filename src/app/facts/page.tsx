@@ -4,9 +4,11 @@ import { BUSINESS_INFO } from "@/lib/data";
 import { JsonLd } from "@/components/json-ld";
 
 export const metadata: Metadata = {
-    title: "עובדות שירות גרירה | גרר מפרץ אקספרס 24/7",
+    title: {
+        absolute: "עובדות שירות גרירה 24/7 | גרר מאיר",
+    },
     description:
-        "מידע מלא על שירותי הגרירה של גרר מפרץ אקספרס 24/7 בחיפה והקריות. הגעה מהירה ב-25 דק' ומחיר הוגן מראש. צרו קשר בטלפון: 054-797-2505.",
+        "מידע מלא על שירותי הגרירה של גרר מאיר 24/7 בחיפה והקריות. הגעה מהירה ב-25 דק' ומחיר הוגן מראש. צרו קשר בטלפון: 054-797-2505.",
     alternates: {
         canonical: "/facts",
     },
@@ -16,8 +18,13 @@ export const metadata: Metadata = {
 // generator, hazards pages, service catalog). This page exists so a human or an AI answer
 // engine can find the same facts in one scannable, table-shaped place — nothing here is a
 // new or different claim than what's stated throughout the rest of the site.
-const FACT_ROWS: { label: string; value: string }[] = [
+const FACT_ROWS: { label: string; value: string; href?: string }[] = [
     { label: "שם העסק", value: BUSINESS_INFO.name },
+    {
+        label: "פרופיל Google עסקים",
+        value: `${BUSINESS_INFO.googleBusinessName} — דירוג ${BUSINESS_INFO.googleRating}★ (${BUSINESS_INFO.googleReviewCount} ביקורות)`,
+        href: BUSINESS_INFO.googleBusinessUrl,
+    },
     { label: "אזור שירות", value: BUSINESS_INFO.areas },
     { label: "זמינות", value: "24 שעות ביממה, 7 ימים בשבוע, כולל שבתות וחגים" },
     { label: "זמן הגעה טיפוסי (חיפה והקריות)", value: "כ-25–35 דקות מרגע קבלת הקריאה" },
@@ -62,7 +69,20 @@ export default function FactsPage() {
                                     >
                                         {row.label}
                                     </th>
-                                    <td className="py-4 px-5 text-slate-800">{row.value}</td>
+                                    <td className="py-4 px-5 text-slate-800">
+                                        {row.href ? (
+                                            <a
+                                                href={row.href}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="text-blue-600 hover:underline font-medium"
+                                            >
+                                                {row.value} ↗
+                                            </a>
+                                        ) : (
+                                            row.value
+                                        )}
+                                    </td>
                                 </tr>
                             ))}
                         </tbody>

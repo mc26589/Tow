@@ -10,11 +10,11 @@ export function Header() {
                 <Link href="/" className="flex items-center gap-2 group focus-ring rounded-lg p-1 -ml-1">
                     <div className="w-12 h-12 rounded-xl flex items-center justify-center shadow-md relative overflow-hidden
                           group-hover:shadow-lg transition-shadow">
-                        <Image src="/logo.png" alt="לוגו גרר מפרץ אקספרס" fill className="object-cover" priority sizes="(max-width: 768px) 48px, 48px" />
+                        <Image src="/logo.png" alt="לוגו גרר מאיר" fill className="object-cover" priority sizes="(max-width: 768px) 48px, 48px" />
                     </div>
                     <div className="flex flex-col">
                         <span className="font-rubik font-black text-xl text-slate-900 leading-tight">
-                            גרר מפרץ אקספרס
+                            גרר מאיר
                         </span>
                         <span className="text-xs font-medium text-slate-500 leading-tight hidden sm:block">
                             שירותי גרירה 24/7

@@ -66,7 +66,7 @@ export function generateValueProps(city: string, vehicle: string) {
 
     const prop1Variations = [
         {
-            title: `הגעה אקספרס ל${city}`,
+            title: `הגעה מהירה ל${city}`,
             desc: `פרוסים בכל שכונות ${city}. זמן תגובה של עד 30 דקות בממוצע. לא נשאיר אתכם לחכות בצד הכביש.`,
         },
         {

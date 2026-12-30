@@ -7,14 +7,14 @@ import { ShieldCheck, Anchor, Wrench, FileCheck, MapPin, HeartHandshake } from "
 
 export const metadata: Metadata = {
   title: {
-    absolute: "אודות גרר מפרץ אקספרס | 15+ שנות ניסיון וביטוח מלא בחיפה",
+    absolute: "אודות גרר מאיר | 15+ שנות ניסיון וביטוח מלא בחיפה והקריות",
   },
-  description: "הכירו את גרר מפרץ אקספרס — 15+ שנות ניסיון בחיפה והקריות (דירוג 4.9★). ביטוח סחר מלא, חשבונית מס להחזר מחברת הביטוח ומחיר סופי בטלפון: 054-797-2505",
-  keywords: ["אודות גרר מפרץ אקספרס", "גרירה בחיפה", "חילוץ רכבים בצפון", "סיפור החברה", "ביטוח חילוץ רכב", "גרר אמין"],
+  description: "הכירו את גרר מאיר — 15+ שנות ניסיון בחיפה והקריות (דירוג 4.9★). ביטוח סחר מלא, חשבונית מס להחזר מחברת הביטוח ומחיר סופי בטלפון: 054-797-2505",
+  keywords: ["אודות גרר מאיר", "גרר מאיר", "גרירה בחיפה", "חילוץ רכבים בצפון", "סיפור החברה", "ביטוח חילוץ רכב", "גרר אמין"],
   openGraph: {
-    title: "אודות גרר מפרץ אקספרס | מקצועיות, שקיפות וביטוח מקיף",
-    description: "הכירו את צוות המומחים של גרר מפרץ אקספרס. שירותי גרירה מהירים בחיפה והקריות, עם דגש על אמינות ושירות מעל הכל.",
-    images: [{ url: "/images/about-tow-truck-haifa.png", width: 1200, height: 630, alt: "גרר מפרץ אקספרס בפעולה בחיפה" }],
+    title: "אודות גרר מאיר | מקצועיות, שקיפות וביטוח מקיף",
+    description: "הכירו את צוות המומחים של גרר מאיר. שירותי גרירה מהירים בחיפה והקריות, עם דגש על אמינות ושירות מעל הכל.",
+    images: [{ url: "/images/about-tow-truck-haifa.png", width: 1200, height: 630, alt: "גרר מאיר בפעולה בחיפה" }],
     url: "/about",
     locale: "he_IL",
     type: "website",
@@ -33,7 +33,7 @@ export default function AboutPage() {
       <section className="relative w-full h-[60vh] min-h-[500px] flex items-center justify-center overflow-hidden">
         <Image 
           src="/images/about-tow-truck-haifa.png" 
-          alt="גרר מפרץ אקספרס במהלך שירות פריצה וחילוץ בחיפה" 
+          alt="גרר מאיר במהלך שירות גרירה וחילוץ בחיפה" 
           fill 
           priority
           sizes="100vw"
@@ -82,7 +82,7 @@ export default function AboutPage() {
               </div>
               <div className="prose prose-lg prose-slate text-slate-600 font-heebo leading-relaxed max-w-none">
                 <p>
-                  גרר מפרץ אקספרס הוקמה מתוך חזון ברור: לקחת את התחום המורכב של גרירה וחילוץ, ולהפוך אותו לשירות נגיש, אנושי ומקצועי. כאשר אנו מגיעים ללקוח, אנו מבינים שהוא נמצא באחד הרגעים הלחוצים והפגיעים שלו.
+                  גרר מאיר הוקמה מתוך חזון ברור: לקחת את התחום המורכב של גרירה וחילוץ, ולהפוך אותו לשירות נגיש, אנושי ומקצועי. כאשר אנו מגיעים ללקוח, אנו מבינים שהוא נמצא באחד הרגעים הלחוצים והפגיעים שלו.
                 </p>
                 <p>
                   הסיפור שלנו נכתב בכל יום מחדש על כבישי ישראל, עם כל כלי רכב שאנו מסייעים לו לחזור הביתה בשלום. מצוות קטן עם משאית גרירה אחת, צמחנו בזכות אמון הלקוחות והמלצות מפה לאוזן, לצי רכבי החילוץ מהמתקדמים בצפון שיודע לתת מענה לכל תקלה או תאונה.
@@ -177,12 +177,22 @@ export default function AboutPage() {
             <p className="text-xl text-slate-600 mb-10 max-w-2xl mx-auto font-heebo">
               הצוות שלנו מוכן לקריאה שלכם עם ציוד גרירה מתקדם ומחלצים אדיבים ומוסמכים.
             </p>
-            <Link 
-              href={`tel:${BUSINESS_INFO.phone}`}
-              className="inline-flex items-center justify-center px-10 py-5 text-xl font-bold rounded-full text-slate-900 bg-alert-400 hover:bg-alert-300 transition-all shadow-lg hover:shadow-alert-500/30 hover:-translate-y-1"
-            >
-              לחוג לחילוץ מהיר ☎️
-            </Link>
+            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
+              <Link 
+                href={`tel:+${BUSINESS_INFO.phone}`}
+                className="inline-flex items-center justify-center px-10 py-5 text-xl font-bold rounded-full text-slate-900 bg-alert-400 hover:bg-alert-300 transition-all shadow-lg hover:shadow-alert-500/30 hover:-translate-y-1"
+              >
+                חייגו לחילוץ מהיר ☎️
+              </Link>
+              <a
+                href={BUSINESS_INFO.googleBusinessUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center justify-center gap-2 px-8 py-5 text-lg font-bold rounded-full text-slate-800 bg-white border-2 border-slate-200 hover:border-trust-blue-400 hover:text-trust-blue-700 transition-all shadow-sm"
+              >
+                <span>⭐ פרופיל גרר מאיר בגוגל ({BUSINESS_INFO.googleRating} · {BUSINESS_INFO.googleReviewCount} ביקורות)</span>
+              </a>
+            </div>
           </div>
 
         </div>

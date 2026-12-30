@@ -93,7 +93,7 @@ export default async function NeighborhoodPage({ params }: PageProps) {
                     </h1>
 
                     <p className="text-lg text-blue-100 max-w-xl mx-auto mb-8 leading-relaxed">
-                        גרר מפרץ אקספרס מציע שירותי גרירה ב{neighborhood.name_he} ({city.name_he}). הזנקת צוות קרוב אליך לחילוץ מהיר ובטוח.
+                        גרר מאיר מציע שירותי גרירה ב{neighborhood.name_he} ({city.name_he}). הזנקת צוות קרוב אליך לחילוץ מהיר ובטוח.
                     </p>
 
                     <div className="flex flex-col sm:flex-row items-center justify-center gap-3">
@@ -120,7 +120,14 @@ export default async function NeighborhoodPage({ params }: PageProps) {
                     <div className="flex flex-wrap items-center justify-center gap-6 mt-8 text-sm text-blue-100 font-medium">
                         <span>⚡ הגעה ב-20–25 דק&apos;</span>
                         <span>💰 החל מ-150 ₪</span>
-                        <span>⭐ 4.9/5 דירוג לקוחות</span>
+                        <a
+                            href={BUSINESS_INFO.googleBusinessUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="hover:text-white underline decoration-blue-200/60 underline-offset-4 transition-colors"
+                        >
+                            ⭐ {BUSINESS_INFO.googleRating}/5 בגוגל ({BUSINESS_INFO.googleReviewCount} ביקורות)
+                        </a>
                     </div>
                 </div>
             </section>

@@ -7,7 +7,7 @@ export const revalidate = 3600; // Revalidate every hour
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://grar-haifa.vercel.app';
-    const staticLastMod = new Date('2026-12-26T00:00:00Z');
+    const staticLastMod = new Date('2026-12-30T00:00:00Z');
     const latestGuideDate = GUIDES.reduce((latest, g) => {
         const d = new Date(g.publishDate);
         return !isNaN(d.getTime()) && d > latest ? d : latest;

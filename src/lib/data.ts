@@ -28,23 +28,23 @@ export const VEHICLES = [
 ] as const;
 
 export const BUSINESS_INFO = {
-    name: "גרר מפרץ אקספרס - שירותי גרירה",
+    name: "גרר מאיר",
+    googleBusinessName: "גרר מאיר-בחיפה והקריות",
     phone: "972547972505",
     displayPhone: "054-797-2505",
     whatsappBase: "https://wa.me/972547972505",
-    description: "שירותי גרירה מהירים ומקצועיים בצפון הארץ. הגעה מהירה, מחירים הוגנים, 24/7.",
+    googleBusinessUrl: "https://maps.app.goo.gl/LoaaQ5Vk8NeCjeok6",
+    googleMapsPlaceUrl:
+        "https://www.google.com/maps/place/%D7%92%D7%A8%D7%A8+%D7%9E%D7%90%D7%99%D7%A8-%D7%91%D7%97%D7%99%D7%A4%D7%94+%D7%95%D7%94%D7%A7%D7%A8%D7%99%D7%95%D7%AA/@32.7966189,35.0392105,11z/data=!4m6!3m5!1s0x151db79a76d12567:0x92f0b0a07691800e!8m2!3d32.7966189!4d35.0392106!16s%2Fg%2F11n843xmmx",
+    googleRating: "5.0",
+    googleReviewCount: 144,
+    description: "גרר מאיר — שירותי גרירה וחילוץ מהירים ומקצועיים בחיפה, הקריות וצפון הארץ. הגעה מהירה, מחירים הוגנים, 24/7.",
     areas: "חיפה והקריות, טירת כרמל, נשר, עכו, יקנעם, קרית טבעון, רכסים",
-    // Entity-triangulation links (GEO / Local SEO): AI answer engines and Google cross-check
-    // these profiles against the on-site NAP (Name, Address, Phone) to verify the business is
-    // real and trustworthy before citing it. Fill in the real URLs once available — an empty
-    // or placeholder URL here is worse than omitting it, so leave an entry blank/commented out
-    // until you have the actual link.
+    // Entity-triangulation links (GEO / Local SEO): cross-checked by Google and AI answer engines
+    // against on-site NAP (Name, Address/Area, Phone) to verify the business entity.
     sameAs: [
-        // "https://www.google.com/maps/place/YOUR_GOOGLE_BUSINESS_PROFILE_ID",
-        // "https://www.facebook.com/YOUR_PAGE",
-        // "https://www.instagram.com/YOUR_HANDLE",
-        // "https://www.waze.com/he/live-map/directions/YOUR_WAZE_PIN",
-        // "https://www.d144.co.il/YOUR_LISTING",
+        "https://maps.app.goo.gl/LoaaQ5Vk8NeCjeok6",
+        "https://www.google.com/maps/place/%D7%92%D7%A8%D7%A8+%D7%9E%D7%90%D7%99%D7%A8-%D7%91%D7%97%D7%99%D7%A4%D7%94+%D7%95%D7%94%D7%A7%D7%A8%D7%99%D7%95%D7%AA/@32.7966189,35.0392105,11z/data=!4m6!3m5!1s0x151db79a76d12567:0x92f0b0a07691800e!8m2!3d32.7966189!4d35.0392106!16s%2Fg%2F11n843xmmx",
     ] as string[],
 } as const;
 

@@ -39,6 +39,8 @@ const TOOLS: WebMcpTool[] = [
             text(
                 JSON.stringify({
                     business: BUSINESS_INFO.name,
+                    google_business_profile: BUSINESS_INFO.googleBusinessUrl,
+                    google_rating: `${BUSINESS_INFO.googleRating}/5 (${BUSINESS_INFO.googleReviewCount} reviews)`,
                     phone: BUSINESS_INFO.displayPhone,
                     phone_international: `+${BUSINESS_INFO.phone}`,
                     whatsapp: BUSINESS_INFO.whatsappBase,

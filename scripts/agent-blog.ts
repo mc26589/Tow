@@ -142,7 +142,7 @@ async function suggestTopicWithGemini(
     const titlesList = existingTitles.slice(-25).join("\n- ");
     const today = new Date().toISOString().split("T")[0];
 
-    const prompt = `אתה מומחה SEO לאתר של חברת גרירת רכבים "גרר מפרץ אקספרס" בחיפה והקריות.
+    const prompt = `אתה מומחה SEO לאתר של חברת גרירת רכבים "גרר מאיר" בחיפה והקריות.
 התאריך היום: ${today}.
 
 הנה כותרות מאמרים שכבר קיימים באתר (אסור לחזור עליהם או לכתוב נושא דומה!):
@@ -206,7 +206,7 @@ async function generateArticle(
         "שירותי גרירה",
     ];
 
-    const prompt = `אתה כותב תוכן מומחה ומומחה CTR (שיעור הקלקות בגוגל) לבלוג של חברת גרירת רכבים בחיפה והקריות בשם "גרר מפרץ אקספרס".
+    const prompt = `אתה כותב תוכן מומחה ומומחה CTR (שיעור הקלקות בגוגל) לבלוג של חברת גרירת רכבים בחיפה והקריות בשם "גרר מאיר".
 
 התאריך היום: ${today} (שנת ${currentYear}).
 הקשר עונתי/מזג אוויר נוכחי: ${weatherContext || "חיפה והקריות"}

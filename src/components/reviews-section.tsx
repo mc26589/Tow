@@ -1,4 +1,5 @@
 import { supabase } from "@/lib/supabase";
+import { BUSINESS_INFO } from "@/lib/data";
 import type { Review } from "@/lib/types";
 
 // Star rating component
@@ -57,7 +58,28 @@ export async function ReviewsSection({ cityId }: ReviewsSectionProps) {
     const { data: reviews } = await query;
 
     if (!reviews || reviews.length === 0) {
-        return null;
+        return (
+            <section className="py-12 bg-slate-50" id="reviews">
+                <div className="max-w-4xl mx-auto px-4 text-center">
+                    <h2 className="font-rubik font-black text-2xl md:text-3xl text-slate-900 mb-3 tracking-tight">
+                        ⭐ ביקורות מאומתות של {BUSINESS_INFO.name} בגוגל
+                    </h2>
+                    <p className="text-slate-600 text-base md:text-lg font-medium mb-5">
+                        דירוג {BUSINESS_INFO.googleRating}/5 מ-{BUSINESS_INFO.googleReviewCount} לקוחות מרוצים בחיפה, הקריות והצפון
+                    </p>
+                    <a
+                        href={BUSINESS_INFO.googleBusinessUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 bg-white border border-slate-200 hover:border-trust-blue-400
+                         text-slate-800 hover:text-trust-blue-700 rounded-full px-6 py-3 text-sm font-bold shadow-sm transition-all"
+                    >
+                        <span>צפו בכל הביקורות בפרופיל Google עסקים של {BUSINESS_INFO.name}</span>
+                        <span dir="ltr" aria-hidden="true">↗</span>
+                    </a>
+                </div>
+            </section>
+        );
     }
 
     return (
@@ -67,9 +89,22 @@ export async function ReviewsSection({ cityId }: ReviewsSectionProps) {
                     <h2 className="font-rubik font-black text-3xl md:text-4xl text-slate-900 mb-3 tracking-tight">
                         💬 מה הלקוחות שלנו אומרים
                     </h2>
-                    <p className="text-slate-600 text-lg font-medium">
-                        מאות לקוחות מרוצים בצפון הארץ שקיבלו שירות מעל ומעבר
+                    <p className="text-slate-600 text-lg font-medium mb-4">
+                        מאות לקוחות מרוצים בצפון הארץ שקיבלו שירות מעל ומעבר מ{BUSINESS_INFO.name}
                     </p>
+                    <a
+                        href={BUSINESS_INFO.googleBusinessUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-2 bg-white border border-slate-200 hover:border-trust-blue-400
+                         text-slate-800 hover:text-trust-blue-700 rounded-full px-5 py-2 text-sm font-bold shadow-sm transition-all"
+                    >
+                        <span aria-hidden="true">⭐</span>
+                        <span>
+                            דירוג {BUSINESS_INFO.googleRating}/5 מ-{BUSINESS_INFO.googleReviewCount} ביקורות מאומתות בגוגל — צפו בפרופיל {BUSINESS_INFO.name}
+                        </span>
+                        <span dir="ltr" aria-hidden="true">↗</span>
+                    </a>
                 </div>
 
                 <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">

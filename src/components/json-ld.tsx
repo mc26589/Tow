@@ -38,12 +38,14 @@ export function JsonLd({ cityName, citySlug, vehicleName, vehicleSlug, faqs, isH
         // queries can resolve this entity correctly, per the 24/7 emergency-dispatch nature of the service.
         "@type": ["LocalBusiness", "AutoRepair", "EmergencyService"],
         "@id": `${baseUrl}/#business`,
-        name: "גרר מפרץ אקספרס - שירותי גרירה",
+        name: BUSINESS_INFO.name,
+        alternateName: [BUSINESS_INFO.googleBusinessName, "גרר מאיר - שירותי גרירה"],
         description: vehicleName && cityName
             ? `שירותי גרירה מקצועיים ל${vehicleName} ב${cityName}. הגעה מהירה תוך 30 דקות, מחירים הוגנים, 24/7.`
-            : "שירותי גרירה מהירים ומקצועיים בחיפה, הקריות ואזור הצפון. 24/7.",
+            : "גרר מאיר — שירותי גרירה מהירים ומקצועיים בחיפה, הקריות ואזור הצפון. 24/7.",
         telephone: `+${BUSINESS_INFO.phone}`,
         url: baseUrl,
+        hasMap: BUSINESS_INFO.googleBusinessUrl,
         image: `${baseUrl}/logo.png`,
         priceRange: "$$",
         ...(BUSINESS_INFO.sameAs && BUSINESS_INFO.sameAs.length > 0 ? { sameAs: BUSINESS_INFO.sameAs } : {}),
@@ -72,8 +74,8 @@ export function JsonLd({ cityName, citySlug, vehicleName, vehicleSlug, faqs, isH
                 "@type": "GeoCircle",
                 geoMidpoint: {
                     "@type": "GeoCoordinates",
-                    latitude: 32.794,
-                    longitude: 34.989,
+                    latitude: 32.7966189,
+                    longitude: 35.0392106,
                 },
                 geoRadius: "30000",
             },
@@ -85,8 +87,8 @@ export function JsonLd({ cityName, citySlug, vehicleName, vehicleSlug, faqs, isH
         },
         aggregateRating: {
             "@type": "AggregateRating",
-            ratingValue: "4.9",
-            reviewCount: "127",
+            ratingValue: BUSINESS_INFO.googleRating,
+            reviewCount: String(BUSINESS_INFO.googleReviewCount),
         },
         hasOfferCatalog: {
             "@type": "OfferCatalog",
@@ -234,9 +236,10 @@ export function JsonLd({ cityName, citySlug, vehicleName, vehicleSlug, faqs, isH
         schemas.push({
             "@context": "https://schema.org",
             "@type": "WebSite",
-            "name": "גרר מפרץ אקספרס",
-            "alternateName": ["גרר חיפה", "גרר בחיפה והקריות"],
+            "name": BUSINESS_INFO.name,
+            "alternateName": [BUSINESS_INFO.googleBusinessName, "גרר מאיר - שירותי גרירה", "גרר חיפה", "גרר בחיפה והקריות"],
             "url": baseUrl,
+            "sameAs": BUSINESS_INFO.sameAs,
             "inLanguage": "he",
         });
     }

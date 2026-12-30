@@ -310,7 +310,7 @@ export async function getTrendingTopicForArticle(
         if (!isTopicCovered(candidate.topic, existingTitles)) {
             return {
                 topic: candidate.topic,
-                keywords: [candidate.topic, 'חיפה והקריות', 'גרר מפרץ אקספרס'],
+                keywords: [candidate.topic, 'חיפה והקריות', 'גרר מאיר'],
                 source: 'gsc-opportunity',
                 weatherContext,
             };
@@ -345,7 +345,7 @@ export async function getTrendingTopicForArticle(
                     if (q && !isTopicCovered(q, existingTitles)) {
                         return {
                             topic: q,
-                            keywords: [q, 'חיפה והקריות', 'גרר מפרץ אקספרס'],
+                            keywords: [q, 'חיפה והקריות', 'גרר מאיר'],
                             source: 'seo-researcher',
                             weatherContext: row.emergency_context || weatherContext,
                         };

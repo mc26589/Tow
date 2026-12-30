@@ -122,7 +122,7 @@ export default async function CityPillarPage({ params }: PageProps) {
                     </h1>
 
                     <p className="text-lg md:text-xl text-blue-100 max-w-3xl mx-auto mb-8 leading-relaxed">
-                        נתקעתם עם הרכב {locationPhrase}? גרר מפרץ אקספרס זמין 24 שעות ביממה להגעה תוך {eta} לכל שכונה וציר מרכזי.
+                        נתקעתם עם הרכב {locationPhrase}? גרר מאיר זמין 24 שעות ביממה להגעה תוך {eta} לכל שכונה וציר מרכזי.
                         גרירת רכבים פרטיים, חשמליים ומסחריים, חילוצי חניונים ותקלות בדרך — מחיר סופי ושקוף בטלפון.
                     </p>
 
@@ -144,7 +144,14 @@ export default async function CityPillarPage({ params }: PageProps) {
                     </div>
 
                     <div className="flex flex-wrap items-center justify-center gap-6 mt-8 text-sm text-blue-100 font-medium">
-                        <span>⭐ 4.9/5 דירוג לקוחות</span>
+                        <a
+                            href={BUSINESS_INFO.googleBusinessUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="hover:text-white underline decoration-blue-200/60 underline-offset-4 transition-colors"
+                        >
+                            ⭐ {BUSINESS_INFO.googleRating}/5 בגוגל ({BUSINESS_INFO.googleReviewCount} ביקורות)
+                        </a>
                         <span>⚡ {eta} ממוצע הגעה</span>
                         <span>💰 החל מ-150 ₪</span>
                     </div>

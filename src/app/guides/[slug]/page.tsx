@@ -21,9 +21,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     const guide = GUIDES.find(g => g.slug === slug);
     if (!guide) return {};
 
-    // Avoid double-branding ("| גרר מפרץ אקספרס | גרר מפרץ אקספרס") and keep SERP title <= 65 chars
-    const cleanTitle = guide.title.replace(/\s*[|\-–]\s*גרר מפרץ אקספרס\s*$/, "").trim();
-    const withBrand = `${cleanTitle} | מפרץ אקספרס`;
+    // Avoid double-branding ("| גרר מאיר | גרר מאיר") and keep SERP title <= 65 chars
+    const cleanTitle = guide.title.replace(/\s*[|\-–]\s*(?:גרר מאיר|גרר מפרץ אקספרס|מפרץ אקספרס)\s*$/, "").trim();
+    const withBrand = `${cleanTitle} | גרר מאיר`;
     const finalTitle = withBrand.length <= 65 ? withBrand : cleanTitle;
 
     return {
