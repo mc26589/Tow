@@ -1,5 +1,19 @@
 # יומן בקרה ושינויי SEO אוטונומי — גרר מאיר
 
+## מחזור אופטימיזציה אוטונומי — 2027-01-01 14:44 UTC
+
+- **נתוני GSC (4 ימים אחרונים 2026-12-26..2026-12-29):** 3 קליקים, 71 חשיפות, CTR 4.23%, מיקום ממוצע 28.56
+- **בסיס השוואה (28 ימים 2026-11-28..2026-12-25):** 2 קליקים, 664 חשיפות, CTR 0.30%, מיקום ממוצע 24.78
+- **עמודים ששודרגו (2):** /guides/hybrid-battery-failure-towing-haifa, /guides/dashboard-warning-lights-complete-guide
+- **עמודים חדשים שנוצרו (0):** ללא (אין אשכולות חסרים מתאימים)
+- **דילוג צינון 12 יום (9):** /guides/automatic-transmission-repair-haifa, /guides/libra-car-insurance-haifa-tow, /areas, /guides/engine-oil-5w30-haifa-krayot-guide, /guides/kovesh-807-towing-guide, /guides/car-wont-start-morning-causes-solutions, /guides/clicking-noises-automatic-transmission-haifa, /guides/haifa-emergency-towing-guide, /guides/strange-engine-noises-when-to-call-tow
+
+### פירוט שינויי אופטימיזציה:
+- `/` [striking_distance]: גרר מאיר - שירותי גרירה בחיפה והקריות 24/7 — Optimized home page title and description for high-intent local queries like גרר בחיפה, ensuring inclusion of 24/7, speed, and phone number 054-797-2505.
+- `/guides/hybrid-battery-failure-towing-haifa` [striking_distance]: קורולה ויאריס היברידית: תקלות סוללה וגרירה — Targeted the query 'קורולה היברידית בעיית סוללה' with specific h2 content, FAQs, and internal linking to boost CTR and rank position.
+- `/guides/dashboard-warning-lights-complete-guide` [striking_distance]: נורות אזהרה ברכב: מתי חובה לגרור בחיפה — Enhanced content for striking distance position 10 by providing structured answers to common warning light emergencies and clear call to action.
+
+---
 ## מחזור אופטימיזציה אוטונומי — 2026-12-29 14:45 UTC
 
 - **נתוני GSC (4 ימים אחרונים 2026-12-23..2026-12-26):** 1 קליקים, 45 חשיפות, CTR 2.22%, מיקום ממוצע 23.67
